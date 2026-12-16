@@ -148,7 +148,7 @@ export function renderSvg(L, spec, theme, opts = {}) {
     out.push(`<g data-id="${escapeXml(g.id)}">`);
     out.push(S.rect(g.x, g.y, g.w, g.h, { radius: theme.group.radius, fill: st.fill, stroke: st.stroke, strokeWidth: theme.group.strokeWidth, dash: st.dash }));
     const ls = theme.group.labelSize;
-    let lx = g.x + 12;
+    let lx = g.titleX ?? g.x + 12;
     const ly = theme.group.labelOutside ? g.y - gl + 4 : g.y + 6;
     const t = [];
     const x0 = lx;

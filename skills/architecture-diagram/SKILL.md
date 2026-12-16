@@ -136,8 +136,11 @@ Exit code 1 means spec errors. Each error names the field and lists valid values
 | label wraps to N lines | shorten `label`; move detail to `sublabel` |
 | icon not found | use a name from `icons.mjs search`; fetch the cloud pack; or `icons.mjs fetch <name>` |
 | node with no edges | connect it or delete it |
+| edges run on the same line | reorder nodes; change `direction`; split the diagram |
+| edge crosses a group title | shorten the group `label` (put detail in the subtitle); reorder nodes; change `direction` |
 
 Stop when there are no warnings and the picture reads clearly from left to right (or top to bottom).
+Do not deliver a diagram that still has warnings. If one cannot be fixed, tell the user which one and why.
 
 **7. Deliver.** Give the paths of the SVG and PNG. Mention the editable exports
 (`.excalidraw` for excalidraw.com, `.drawio` for diagrams.net, `.mmd` for Mermaid in GitHub/Notion) and create
@@ -153,5 +156,10 @@ later changes.
 - Use `dashed` for async or optional flows, `step` numbers for a request sequence.
 - Use groups for real boundaries: network, account, cluster, team, trust zone. Do not nest more than 3 levels.
 - Use `kind` consistently: same kind = same colour = same meaning. Add `"legend": true` when kinds carry meaning.
+- Put checks and filters (guards, validators, rate limiters) inside the path they check: `A -> guard -> B`.
+  Only real sources (users, clients, schedulers) have no incoming edge.
+- Keep side concerns (evals, monitoring, logging, admin tools) out of the main-flow groups. Put them at the edge
+  of the diagram or in their own group, so they do not stretch the main flow.
+- One icon per meaning: two different nodes never share an icon.
 - Patterns for common systems (3-tier, microservices, event-driven, RAG, data pipeline, Kubernetes):
   [references/patterns.md](references/patterns.md).

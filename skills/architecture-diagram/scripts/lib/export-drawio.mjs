@@ -30,7 +30,7 @@ export function toDrawio(L, spec, theme, offset) {
     const s = style({
       rounded: theme.group.radius ? 1 : 0, arcSize: 4, whiteSpace: 'wrap', html: 1, container: 1, collapsible: 0,
       fillColor: st.fill === 'none' ? 'none' : st.fill, strokeColor: st.stroke, dashed: st.dash ? 1 : 0,
-      verticalAlign: 'top', align: 'left', spacingLeft: 12, spacingTop: 4, fontStyle: 1, fontSize: theme.group.labelSize,
+      verticalAlign: 'top', align: 'left', spacingLeft: Math.round((g.titleX ?? g.x + 12) - g.x), spacingTop: 4, fontStyle: 1, fontSize: theme.group.labelSize,
       fontColor: theme.group.labelColor, fontFamily: font, fontSource,
     });
     cells.push(`<mxCell id="g_${g.id}" value="${escapeXml(g.label)}" style="${s}" vertex="1" parent="${parentOf(g.parent)}"><mxGeometry x="${r(p.x)}" y="${r(p.y)}" width="${r(g.w)}" height="${r(g.h)}" as="geometry"/></mxCell>`);

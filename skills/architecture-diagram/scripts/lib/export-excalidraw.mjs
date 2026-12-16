@@ -49,7 +49,7 @@ export function toExcalidraw(L, spec, theme, offset) {
     });
     els.push(r);
     byId.set(g.id, r);
-    els.push(textEl(g.x + ox + 12, g.y + oy + (theme.group.labelOutside ? -26 : 8), g.label, { size: 16, family, color: theme.group.labelColor }));
+    els.push(textEl((g.titleX ?? g.x + 12) + ox, g.y + oy + (theme.group.labelOutside ? -26 : 8), g.label, { size: 16, family, color: theme.group.labelColor }));
   }
 
   for (const node of L.nodes) {

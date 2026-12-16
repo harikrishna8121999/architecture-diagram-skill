@@ -1,18 +1,6 @@
 // Checks the finished layout for problems a reader would notice.
-const segs = (pts) => pts.slice(1).map((p, i) => [pts[i], p]);
+import { segs, segRect, sharedLength } from './geom.mjs';
 
-function segRect(a, b, r, pad = 2) {
-  // Liang-Barsky clip of segment a-b against rect shrunk by pad
-  const x0 = r.x + pad, y0 = r.y + pad, x1 = r.x + r.w - pad, y1 = r.y + r.h - pad;
-  let t0 = 0, t1 = 1;
-  const dx = b.x - a.x, dy = b.y - a.y;
-  for (const [p, q] of [[-dx, a.x - x0], [dx, x1 - a.x], [-dy, a.y - y0], [dy, y1 - a.y]]) {
-    if (p === 0) { if (q < 0) return false; continue; }
-    const t = q / p;
-    if (p < 0) { if (t > t1) return false; if (t > t0) t0 = t; } else { if (t < t0) return false; if (t < t1) t1 = t; }
-  }
-  return t1 - t0 > 1e-6;
-}
 function segSeg(a, b, c, d) {
   const o = (p, q, r) => Math.sign((q.y - p.y) * (r.x - q.x) - (q.x - p.x) * (r.y - q.y));
   const o1 = o(a, b, c), o2 = o(a, b, d), o3 = o(c, d, a), o4 = o(c, d, b);
@@ -35,6 +23,14 @@ export function lintLayout(L, spec, size = { width: L.width, height: L.height })
       for (const [a, b] of segs(L.edges[i].points))
         for (const [c, d] of segs(L.edges[j].points)) if (segSeg(a, b, c, d)) crossings++;
   if (crossings > Math.max(2, L.edges.length / 4)) warnings.push(`${crossings} edge crossings. Reorder nodes in the spec (order is respected), group related nodes, or split the diagram.`);
+
+  for (let i = 0; i < L.edges.length; i++)
+    for (let j = i + 1; j < L.edges.length; j++) {
+      let len = 0;
+      for (const s of segs(L.edges[i].points)) for (const t of segs(L.edges[j].points)) len += sharedLength(s, t);
+      if (len > 4) warnings.push(`Edges ${L.edges[i].from} -> ${L.edges[i].to} and ${L.edges[j].from} -> ${L.edges[j].to} run on the same line for ${Math.round(len)} px, so a reader cannot tell them apart. Reorder nodes, change direction, or split the diagram.`);
+    }
+  for (const g of L.groups) for (const id of g.titleBlockedBy || []) warnings.push(`Edge ${id} crosses the title of group "${g.id}". Shorten the group label, reorder nodes, or change direction.`);
 
   const labelBoxes = L.edges.filter((e) => e.labelBox).map((e) => ({ ...e.labelBox, id: e.from + '->' + e.to }));
   for (const lb of labelBoxes) {

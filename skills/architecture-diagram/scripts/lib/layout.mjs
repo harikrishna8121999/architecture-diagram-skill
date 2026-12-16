@@ -1,8 +1,10 @@
 // Turns the spec into absolute coordinates with ELK (Eclipse Layout Kernel).
 // The model never writes coordinates: ELK places nodes, nests groups and routes edges.
 import ELK from 'elkjs/lib/elk.bundled.js';
-import { measureNode, measureEdgeLabel, groupLabelHeight } from './measure.mjs';
+import { measureNode, measureEdgeLabel, groupLabelHeight, LINE } from './measure.mjs';
 import { textWidth } from './text.mjs';
+import { groupStyle } from './render-svg.mjs';
+import { segs, segRect, sharedLength } from './geom.mjs';
 
 const DIR = { right: 'RIGHT', down: 'DOWN', left: 'LEFT', up: 'UP' };
 // Gaps in px. "normal" is tuned so labels on edges between layers have room.
@@ -21,28 +23,37 @@ export async function layoutDiagram(spec, theme) {
   const outside = theme.group.labelOutside;
 
   const nodeInfo = new Map();
-  // Icon-style nodes: edges meet at the icon's centre line, not beside the label text.
+  // Icon-style nodes: edges meet the icon, not the label text below it.
+  // Each edge end gets its own port, so edges never share a line. Two passes:
+  // pass 1 lets ELK pick the port order on each side, pass 2 packs the ports onto the icon in that order.
   const usePorts = theme.node.style === 'icon';
-  const PORT = {
-    right: (m) => [['in', 'WEST', 0, m.iconBox / 2], ['out', 'EAST', m.w, m.iconBox / 2]],
-    left: (m) => [['in', 'EAST', m.w, m.iconBox / 2], ['out', 'WEST', 0, m.iconBox / 2]],
-    down: (m) => [['in', 'NORTH', m.w / 2, 0], ['out', 'SOUTH', m.w / 2, m.h]],
-    up: (m) => [['in', 'SOUTH', m.w / 2, m.h], ['out', 'NORTH', m.w / 2, 0]],
-  }[spec.direction];
+  const [IN_SIDE, OUT_SIDE] = { right: ['WEST', 'EAST'], left: ['EAST', 'WEST'], down: ['NORTH', 'SOUTH'], up: ['SOUTH', 'NORTH'] }[spec.direction];
+  const nodeIds = new Set(spec.nodes.map((n) => n.id));
+  const portsOf = new Map(); // node id -> [{ id, side }]
+  const portId = (e, end) => `${end === 's' ? e.from : e.to}__${e.id}__${end}`;
+  if (usePorts) {
+    const add = (nid, p) => { if (!portsOf.has(nid)) portsOf.set(nid, []); portsOf.get(nid).push(p); };
+    for (const e of spec.edges) {
+      if (nodeIds.has(e.from)) add(e.from, { id: portId(e, 's'), side: OUT_SIDE, other: e.to });
+      if (nodeIds.has(e.to)) add(e.to, { id: portId(e, 't'), side: IN_SIDE, other: e.from });
+    }
+  }
+  let placement = null; // port id -> {x, y}; null in pass 1
   const elkNode = (n) => {
     const m = measureNode(n, theme);
     nodeInfo.set(n.id, m);
     const out = { id: n.id, width: m.w, height: m.h };
-    if (usePorts) {
-      out.layoutOptions = { 'elk.portConstraints': 'FIXED_POS' };
-      out.ports = PORT(m).map(([k, side, x, y]) => ({ id: n.id + '__' + k, x, y, width: 0, height: 0, layoutOptions: { 'elk.port.side': side } }));
+    const ps = portsOf.get(n.id);
+    if (ps) {
+      out.layoutOptions = { 'elk.portConstraints': placement ? 'FIXED_POS' : 'FIXED_SIDE' };
+      out.ports = ps.map((p) => ({ id: p.id, ...(placement?.get(p.id) || { x: 0, y: 0 }), width: 0, height: 0, layoutOptions: { 'elk.port.side': p.side } }));
     }
     return out;
   };
-  const nodeIds = new Set(spec.nodes.map((n) => n.id));
-  const src = (id) => (usePorts && nodeIds.has(id) ? id + '__out' : id);
-  const dst = (id) => (usePorts && nodeIds.has(id) ? id + '__in' : id);
+  const src = (e) => (usePorts && nodeIds.has(e.from) ? portId(e, 's') : e.from);
+  const dst = (e) => (usePorts && nodeIds.has(e.to) ? portId(e, 't') : e.to);
 
+  const build = () => {
   const groupsById = new Map(spec.groups.map((g) => [g.id, { ...g, children: [] }]));
   const roots = [];
   // Keep spec order: ELK's model-order option uses it to break ties.
@@ -83,7 +94,7 @@ export async function layoutDiagram(spec, theme) {
   const edges = spec.edges.map((e) => {
     const lab = measureEdgeLabel(e.label, theme);
     edgeInfo.set(e.id, lab);
-    const out = { id: e.id, sources: [src(e.from)], targets: [dst(e.to)] };
+    const out = { id: e.id, sources: [src(e)], targets: [dst(e)] };
     if (lab) out.labels = [{ id: e.id + '_l', text: e.label, width: lab.w, height: lab.h }];
     return out;
   });
@@ -121,13 +132,23 @@ export async function layoutDiagram(spec, theme) {
   // ELK does not inherit options into compound nodes: copy spacing/direction to every group.
   for (const g of elkGroups.values()) for (const k of SHARED) g.layoutOptions[k] = graph.layoutOptions[k];
 
+  return { graph, edgeInfo };
+  };
+
   const elk = new ELK();
-  let res;
-  try {
-    res = await elk.layout(graph);
-  } catch (e) {
-    const msg = String(e?.message || e).split('\n')[0].slice(0, 300);
-    throw new Error(`Layout engine failed: ${msg}. Check for edges between a group and its own children, or simplify nesting.`);
+  const run = async () => {
+    const { graph, edgeInfo } = build();
+    try {
+      return { res: await elk.layout(graph), edgeInfo };
+    } catch (e) {
+      const msg = String(e?.message || e).split('\n')[0].slice(0, 300);
+      throw new Error(`Layout engine failed: ${msg}. Check for edges between a group and its own children, or simplify nesting.`);
+    }
+  };
+  let { res, edgeInfo } = await run();
+  if (usePorts && portsOf.size) {
+    placement = packPorts(res, portsOf, nodeInfo, theme);
+    ({ res, edgeInfo } = await run());
   }
 
   // Flatten to absolute coordinates.
@@ -179,5 +200,127 @@ export async function layoutDiagram(spec, theme) {
     const r = outEdges.find((x) => x.id === e.id);
     return { ...e, points: r ? r.points : [], labelBox: r?.label || null, m: edgeInfo.get(e.id) };
   });
+  if (routing === 'ORTHOGONAL') straightenJogs(edgesOut, nodes, theme, usePorts);
+  placeGroupTitles(groups, edgesOut, theme);
   return { nodes, groups, edges: edgesOut, width: res.width, height: res.height, routing };
+}
+
+// Pass-2 port positions. Order the ports on each side by where the edge's other end sits in pass 1
+// (ties: the order ELK chose), so edges leave without crossing. Then pack them around the icon's centre line.
+function packPorts(res, portsOf, nodeInfo, theme) {
+  const found = new Map(); // port id -> position from pass 1
+  const centre = new Map(); // node or group id -> absolute centre in pass 1
+  const walk = (n, ox, oy) => {
+    for (const c of n.children || []) {
+      const x = ox + c.x, y = oy + c.y;
+      centre.set(c.id, { x: x + c.width / 2, y: y + c.height / 2 });
+      for (const p of c.ports || []) found.set(p.id, p);
+      walk(c, x, y);
+    }
+  };
+  walk(res, 0, 0);
+  const placement = new Map();
+  const span = Math.max(0, theme.node.iconSize - 14);
+  for (const [nid, ps] of portsOf) {
+    const m = nodeInfo.get(nid);
+    for (const side of new Set(ps.map((p) => p.side))) {
+      const horiz = side === 'NORTH' || side === 'SOUTH';
+      const key = (p) => { const c = centre.get(p.other); return c ? (horiz ? c.x : c.y) : 0; };
+      const own = (p) => (horiz ? found.get(p.id).x : found.get(p.id).y);
+      const list = ps.filter((p) => p.side === side).sort((a, b) => key(a) - key(b) || own(a) - own(b));
+      const k = list.length;
+      const step = k > 1 ? Math.min(14, span / (k - 1)) : 0;
+      list.forEach((p, i) => {
+        const off = (i - (k - 1) / 2) * step;
+        const pos = side === 'NORTH' ? { x: m.w / 2 + off, y: 0 }
+          : side === 'SOUTH' ? { x: m.w / 2 + off, y: m.h }
+          : side === 'WEST' ? { x: 0, y: m.iconBox / 2 + off }
+          : { x: m.w, y: m.iconBox / 2 + off };
+        placement.set(p.id, pos);
+      });
+    }
+  }
+  return placement;
+}
+
+// Remove small sideways steps next to a node ("zig-zags"): slide the end segment over
+// so it lines up with the next one, when the new end point still lands on the node.
+const JOG = 20;
+function straightenJogs(edges, nodes, theme, usePorts) {
+  const byId = new Map(nodes.map((n) => [n.id, n]));
+  const N = theme.node;
+  const range = (n, vertical) => {
+    if (usePorts) {
+      const half = N.iconSize / 2 - 6;
+      const c = vertical ? n.x + n.w / 2 : n.y + n.m.iconBox / 2;
+      return [c - half, c + half];
+    }
+    const r = Math.min(N.radius || 0, 12) + 6;
+    return vertical ? [n.x + r, n.x + n.w - r] : [n.y + r, n.y + n.h - r];
+  };
+  const near = (box, a, b, d) => box && segRect(a, b, box, -d);
+  for (const e of edges) {
+    for (const atEnd of [false, true]) {
+      const pts = e.points;
+      if (pts.length < 4) break;
+      const [p0, p1, p2, p3] = atEnd ? pts.slice(-4).reverse() : pts.slice(0, 4);
+      const vert = Math.abs(p0.x - p1.x) < 0.5;
+      if (!vert && Math.abs(p0.y - p1.y) >= 0.5) continue;
+      const dx = p2.x - p1.x, dy = p2.y - p1.y;
+      const len = Math.hypot(dx, dy);
+      if (len < 0.5 || len >= JOG) continue;
+      if (vert ? Math.abs(dy) > 0.5 : Math.abs(dx) > 0.5) continue; // the step must be sideways
+      if (vert ? Math.abs(p2.x - p3.x) > 0.5 : Math.abs(p2.y - p3.y) > 0.5) continue; // and the line must go on straight
+      const n = byId.get(atEnd ? e.to : e.from);
+      if (!n) continue;
+      const q0 = { x: p0.x + dx, y: p0.y + dy };
+      const [lo, hi] = range(n, vert);
+      const v = vert ? q0.x : q0.y;
+      if (v < lo || v > hi) continue;
+      // The label moves with the segment it sits beside.
+      const ownLabel = e.labelBox && near(e.labelBox, p0, p1, 8) && !near(e.labelBox, p2, p3, 8);
+      const lb = ownLabel ? { ...e.labelBox, x: e.labelBox.x + dx, y: e.labelBox.y + dy } : e.labelBox;
+      let ok = true;
+      for (const m of nodes) if (m !== n && m.id !== (atEnd ? e.from : e.to) && segRect(q0, p2, m)) ok = false;
+      for (const f of edges) {
+        if (f === e || !ok) continue;
+        for (const [nid, p] of [[f.from, f.points[0]], [f.to, f.points[f.points.length - 1]]]) if (nid === n.id && p && Math.hypot(p.x - q0.x, p.y - q0.y) < 8) ok = false;
+        if (segs(f.points).some((s) => sharedLength(s, [q0, p2]) > 2)) ok = false;
+        if (near(f.labelBox, q0, p2, 2)) ok = false;
+        if (ownLabel && f.labelBox && segs(f.points).some(([a, b]) => segRect(a, b, lb, 0))) ok = false;
+      }
+      if (ownLabel && nodes.some((m) => segRect({ x: lb.x, y: lb.y }, { x: lb.x + lb.w, y: lb.y + lb.h }, m, 0))) ok = false;
+      if (!ok) continue;
+      p0.x = q0.x; p0.y = q0.y;
+      e.points = pts.filter((p) => p !== p1 && p !== p2);
+      if (ownLabel) e.labelBox = lb;
+    }
+  }
+}
+
+// Group titles sit at the top left. When an edge runs through that spot, slide the title right
+// to the first free place. Titles that cannot move keep their edges in titleBlockedBy (lint reports them).
+function placeGroupTitles(groups, edges, theme) {
+  const gl = groupLabelHeight(theme), ls = theme.group.labelSize;
+  for (const g of groups) {
+    if (!g.label) continue;
+    const st = groupStyle(g, theme);
+    const tw = textWidth(g.label, ls, theme.font.file, true);
+    const ly = theme.group.labelOutside ? g.y - gl + 4 : g.y + 6;
+    const lead = st.tab ? 0 : st.icon ? ls + 8 : 0;
+    const box = (lx) => (st.tab
+      ? { x: g.x, y: g.y, w: 34 + tw + 4, h: Math.max(26, ls * LINE + 6) }
+      : { x: lx - 4, y: ly, w: lead + tw + 8, h: ls * LINE + 6 });
+    const hits = (b) => edges.filter((e) => segs(e.points).some(([a, c]) => segRect(a, c, b, -3)));
+    let lx = g.x + 12, b = box(lx), blocked = hits(b);
+    if (blocked.length && !st.tab) {
+      for (let x = lx + 4; x - 4 + b.w <= g.x + g.w - 8; x += 4) {
+        const bb = box(x);
+        if (!hits(bb).length) { lx = x; b = bb; blocked = []; break; }
+      }
+    }
+    g.titleX = lx;
+    g.titleBox = b;
+    g.titleBlockedBy = blocked.map((e) => e.from + ' -> ' + e.to);
+  }
 }
