@@ -5,7 +5,7 @@ Thanks for helping. Keep changes small and show a rendered PNG in the pull reque
 ## Setup
 
 ```bash
-npm install        # also installs skills/architecture-diagrams dependencies
+npm install        # also installs skills/architecture-diagram dependencies
 npm test
 npm run gallery    # re-renders docs/gallery; commit the PNGs only when visuals change on purpose
 ```
@@ -22,7 +22,7 @@ npm run gallery    # re-renders docs/gallery; commit the PNGs only when visuals 
 | Exporters | `scripts/lib/export-*.mjs` |
 | Icons | `assets/icons/`, `scripts/build-icon-manifest.mjs`, `scripts/fetch-cloud-icons.mjs` |
 
-All paths are under `skills/architecture-diagrams/`.
+All paths are under `skills/architecture-diagram/`.
 
 ## Rules
 

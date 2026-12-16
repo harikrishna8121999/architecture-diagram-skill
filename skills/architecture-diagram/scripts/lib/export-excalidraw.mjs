@@ -116,7 +116,7 @@ export function toExcalidraw(L, spec, theme, offset) {
     }
   }
   return {
-    type: 'excalidraw', version: 2, source: 'https://github.com/harikrishna8121999/arch-diagrams',
+    type: 'excalidraw', version: 2, source: 'https://github.com/harikrishna8121999/architecture-diagram-skill',
     elements: els,
     appState: { viewBackgroundColor: theme.background, gridSize: null },
     files,

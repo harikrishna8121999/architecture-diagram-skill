@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { rankCandidates, checkSvg, slug } from '../skills/architecture-diagrams/scripts/lib/iconify.mjs';
+import { rankCandidates, checkSvg, slug } from '../skills/architecture-diagram/scripts/lib/iconify.mjs';
 
 const cols = {
   logos: { name: 'SVG Logos', license: { spdx: 'CC0-1.0' } },

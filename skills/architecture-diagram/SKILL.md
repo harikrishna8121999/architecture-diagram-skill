@@ -1,6 +1,6 @@
 ---
-name: architecture-diagrams
-description: Draws professional software architecture diagrams (system design, cloud on AWS/GCP/Azure, Kubernetes, microservices, event-driven, data pipelines, RAG and AI systems) as SVG and PNG, plus editable Excalidraw, draw.io and Mermaid files. Six styles - clean (Eraser-like), sketch (Excalidraw-like), cloud (AWS reference style), whiteboard (Miro-like), blueprint, mono. Use when the user asks for an architecture, system design, infrastructure, cloud, deployment, component or data-flow diagram, or wants to visualize how services connect. The agent writes a small JSON spec and a layout engine places every box and arrow.
+name: architecture-diagram
+description: Draws professional software architecture diagrams (system design and HLD / high-level design, cloud on AWS/GCP/Azure, Kubernetes, microservices, event-driven, data pipelines, RAG and AI systems) as SVG and PNG, plus editable Excalidraw, draw.io and Mermaid files. Six styles - clean (Eraser-like), sketch (Excalidraw-like), cloud (AWS reference style), whiteboard (Miro-like), blueprint, mono. Use when the user asks for an architecture, system design, HLD, infrastructure, cloud, deployment, component or data-flow diagram, or wants to visualize how services connect. The agent writes a small JSON spec and a layout engine places every box and arrow.
 license: MIT
 compatibility: Requires Node.js 18+ and npm. Dependencies install on first run. Cloud vendor icon packs need internet once.
 metadata:
@@ -18,7 +18,7 @@ This skill splits the work. **You decide the structure. The scripts decide the g
 - You look at the PNG, fix the spec, and render again.
 
 All paths below are relative to this skill's folder. Run scripts with the folder's absolute path, e.g.
-`node /path/to/architecture-diagrams/scripts/render.mjs`. The first run installs npm dependencies by itself.
+`node /path/to/architecture-diagram/scripts/render.mjs`. The first run installs npm dependencies by itself.
 
 ## Workflow
 

@@ -1,9 +1,9 @@
 {
-  "name": "architecture-diagrams-skill",
+  "name": "architecture-diagram-skill",
   "private": true,
   "type": "module",
   "version": "0.1.0",
-  "description": "Renderer for the architecture-diagrams agent skill",
+  "description": "Renderer for the architecture-diagram agent skill",
   "license": "MIT",
   "engines": {
     "node": ">=18"

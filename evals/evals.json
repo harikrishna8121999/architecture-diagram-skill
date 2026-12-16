@@ -1,7 +1,7 @@
 [
   {
     "skills": [
-      "architecture-diagrams"
+      "architecture-diagram"
     ],
     "query": "Draw the architecture of this project for the README.",
     "files": [
@@ -17,7 +17,7 @@
   },
   {
     "skills": [
-      "architecture-diagrams"
+      "architecture-diagram"
     ],
     "query": "Make an AWS reference architecture for a serverless image-resize pipeline: S3 upload triggers Lambda, results go to another bucket and DynamoDB. Use the official AWS icons.",
     "files": [],
@@ -30,7 +30,7 @@
   },
   {
     "skills": [
-      "architecture-diagrams"
+      "architecture-diagram"
     ],
     "query": "I want a hand-drawn, Excalidraw-style diagram of a RAG chatbot for my blog post, and I want to tweak it in Excalidraw afterwards.",
     "files": [],
@@ -43,7 +43,7 @@
   },
   {
     "skills": [
-      "architecture-diagrams"
+      "architecture-diagram"
     ],
     "query": "Change the diagram in docs/diagrams/orders.json to the whiteboard style and add a Redis cache in front of the database.",
     "files": [
@@ -57,7 +57,7 @@
   },
   {
     "skills": [
-      "architecture-diagrams"
+      "architecture-diagram"
     ],
     "query": "Draw a UML sequence diagram of the login flow.",
     "files": [],

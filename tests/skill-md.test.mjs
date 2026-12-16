@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const skillDir = path.join(root, 'skills', 'architecture-diagrams');
+const skillDir = path.join(root, 'skills', 'architecture-diagram');
 const text = fs.readFileSync(path.join(skillDir, 'SKILL.md'), 'utf8');
 const fm = text.match(/^---\n([\s\S]*?)\n---\n/);
 

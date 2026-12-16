@@ -39,7 +39,7 @@ export function rankCandidates(ids, collections, query) {
 }
 
 async function getJson(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': 'arch-diagrams-skill' } });
+  const r = await fetch(url, { headers: { 'User-Agent': 'architecture-diagram-skill' } });
   if (!r.ok) throw new Error(`HTTP ${r.status} for ${url}`);
   return r.json();
 }
@@ -67,7 +67,7 @@ export function checkSvg(svg) {
 
 export async function fetchIcon(candidate, asName) {
   const [prefix, name] = candidate.id.split(':');
-  const r = await fetch(`${API}/${prefix}/${name}.svg`, { headers: { 'User-Agent': 'arch-diagrams-skill' } });
+  const r = await fetch(`${API}/${prefix}/${name}.svg`, { headers: { 'User-Agent': 'architecture-diagram-skill' } });
   if (!r.ok) throw new Error(`HTTP ${r.status} downloading ${candidate.id}`);
   const svg = checkSvg(await r.text());
   const id = slug(asName || name.replace(/-(icon|original|plain|logo)$/, ''));

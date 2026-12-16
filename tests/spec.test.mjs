@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { validateSpec } from '../skills/architecture-diagrams/scripts/lib/spec.mjs';
-import { resolveKey, searchIcons } from '../skills/architecture-diagrams/scripts/lib/icons.mjs';
+import { validateSpec } from '../skills/architecture-diagram/scripts/lib/spec.mjs';
+import { resolveKey, searchIcons } from '../skills/architecture-diagram/scripts/lib/icons.mjs';
 
 const ok = { nodes: [{ id: 'a', label: 'A' }, { id: 'b', label: 'B' }], edges: [{ from: 'a', to: 'b' }] };
 

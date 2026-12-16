@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const render = path.join(root, 'skills', 'architecture-diagrams', 'scripts', 'render.mjs');
+const render = path.join(root, 'skills', 'architecture-diagram', 'scripts', 'render.mjs');
 const run = (args) => execFileSync(process.execPath, [render, ...args], { stdio: 'inherit' });
 
 const specs = fs.readdirSync(path.join(root, 'examples')).filter((f) => f.endsWith('.json'));

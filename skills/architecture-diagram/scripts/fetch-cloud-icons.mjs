@@ -20,7 +20,7 @@ import { ICONS_DIR } from './lib/paths.mjs';
 ensureDeps();
 const { unzipSync } = await import('fflate');
 
-const UA = { 'User-Agent': 'Mozilla/5.0 (arch-diagrams icon fetcher)' };
+const UA = { 'User-Agent': 'Mozilla/5.0 (architecture-diagram-skill icon fetcher)' };
 const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 async function get(url) {

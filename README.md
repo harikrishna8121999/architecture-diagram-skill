@@ -1,6 +1,6 @@
-# arch-diagrams
+# architecture-diagram-skill
 
-**An open agent skill that draws architecture diagrams that look designed, not generated.**
+**An open agent skill that draws architecture, system design and HLD diagrams that look designed, not generated.**
 
 Ask your coding agent for a system diagram and you usually get hand-placed HTML boxes: overlapping arrows,
 uneven gaps, random colours. This skill fixes the cause. The model writes only the *structure* (a small JSON spec).
@@ -51,17 +51,17 @@ Requires **Node.js 18+**. npm dependencies install on first use.
 **Claude Code (plugin marketplace)**
 
 ```text
-/plugin marketplace add harikrishna8121999/arch-diagrams
-/plugin install architecture-diagrams@arch-diagrams
+/plugin marketplace add harikrishna8121999/architecture-diagram-skill
+/plugin install architecture-diagram@architecture-diagram-skill
 ```
 
 **Any agent that supports [Agent Skills](https://agentskills.io)** (Claude Code, Codex, Cursor, Gemini CLI, ...):
 copy the skill folder into the agent's skills directory, for example:
 
 ```bash
-git clone https://github.com/harikrishna8121999/arch-diagrams
-cp -r arch-diagrams/skills/architecture-diagrams ~/.claude/skills/      # Claude Code, all projects
-cp -r arch-diagrams/skills/architecture-diagrams .claude/skills/        # one project only
+git clone https://github.com/harikrishna8121999/architecture-diagram-skill
+cp -r architecture-diagram-skill/skills/architecture-diagram ~/.claude/skills/      # Claude Code, all projects
+cp -r architecture-diagram-skill/skills/architecture-diagram .claude/skills/        # one project only
 ```
 
 **Official cloud icons (optional, once per machine)**
@@ -72,7 +72,7 @@ node <skill-folder>/scripts/fetch-cloud-icons.mjs all     # AWS, GCP, Azure, Kub
 
 They are downloaded from each vendor and never committed: vendor terms allow use in diagrams, but not clearly
 redistribution. Oracle Cloud publishes no SVG pack. Export the icons from its draw.io toolkit and import them with
-`--from` (see [icons.md](skills/architecture-diagrams/references/icons.md)).
+`--from` (see [icons.md](skills/architecture-diagram/references/icons.md)).
 
 ## Use
 
@@ -94,7 +94,7 @@ and keeps the spec so later edits are one-line changes.
 The renderer is a normal CLI:
 
 ```bash
-cd skills/architecture-diagrams && npm install
+cd skills/architecture-diagram && npm install
 node scripts/render.mjs ../../examples/aws-serverless.json --format all     # svg png excalidraw drawio mmd
 node scripts/render.mjs ../../examples/rag-chatbot.json --theme all         # one file per theme
 node scripts/validate.mjs my-spec.json                                      # check a spec only
@@ -102,13 +102,13 @@ node scripts/icons.mjs search "load balancer"                               # fi
 node scripts/icons.mjs fetch slack                                          # download a missing logo
 ```
 
-Spec format: [references/spec.md](skills/architecture-diagrams/references/spec.md).
+Spec format: [references/spec.md](skills/architecture-diagram/references/spec.md).
 
 ## Repo layout
 
 ```text
 .claude-plugin/              plugin.json + marketplace.json (Claude Code install)
-skills/architecture-diagrams/
+skills/architecture-diagram/
   SKILL.md                   what the agent reads: workflow, rules, fixes
   references/                spec, themes, icons, patterns, review checklist (read on demand)
   scripts/                   render, validate, icons, fetch-cloud-icons (+ lib/)
@@ -142,4 +142,4 @@ This project is not affiliated with or endorsed by any of them. All product name
 ## License
 
 [MIT](LICENSE). Bundled icons and fonts keep their own licences: see
-[assets/icons/LICENSES.md](skills/architecture-diagrams/assets/icons/LICENSES.md).
+[assets/icons/LICENSES.md](skills/architecture-diagram/assets/icons/LICENSES.md).

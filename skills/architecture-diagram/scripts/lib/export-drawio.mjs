@@ -77,5 +77,5 @@ export function toDrawio(L, spec, theme, offset) {
     const way = pts.length ? `<Array as="points">${pts.map((p) => `<mxPoint x="${r(p.x + offset.x)}" y="${r(p.y + offset.y)}"/>`).join('')}</Array>` : '';
     cells.push(`<mxCell id="${e.id}" value="${escapeXml(label)}" style="${s}" edge="1" parent="1" source="${ref(e.from)}" target="${ref(e.to)}"><mxGeometry relative="1" as="geometry">${way}</mxGeometry></mxCell>`);
   }
-  return `<mxfile host="arch-diagrams"><diagram id="arch" name="${escapeXml(spec.title || 'Architecture')}"><mxGraphModel grid="0" page="0" background="${theme.background}" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/>${cells.join('')}</root></mxGraphModel></diagram></mxfile>\n`;
+  return `<mxfile host="architecture-diagram-skill"><diagram id="arch" name="${escapeXml(spec.title || 'Architecture')}"><mxGraphModel grid="0" page="0" background="${theme.background}" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/>${cells.join('')}</root></mxGraphModel></diagram></mxfile>\n`;
 }
