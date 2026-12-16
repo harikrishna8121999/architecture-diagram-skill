@@ -1,11 +1,5 @@
 // Checks the finished layout for problems a reader would notice.
-import { segs, segRect, sharedLength } from './geom.mjs';
-
-function segSeg(a, b, c, d) {
-  const o = (p, q, r) => Math.sign((q.y - p.y) * (r.x - q.x) - (q.x - p.x) * (r.y - q.y));
-  const o1 = o(a, b, c), o2 = o(a, b, d), o3 = o(c, d, a), o4 = o(c, d, b);
-  return o1 * o2 < 0 && o3 * o4 < 0;
-}
+import { segs, segRect, sharedLength, countCrossings } from './geom.mjs';
 const overlap = (r, s, pad = 0) => r.x < s.x + s.w + pad && s.x < r.x + r.w + pad && r.y < s.y + s.h + pad && s.y < r.y + r.h + pad;
 
 /** size: the final image size {width, height}; the shape check uses it because that is what a reader sees. */
@@ -17,11 +11,7 @@ export function lintLayout(L, spec, size = { width: L.width, height: L.height })
       if (segs(e.points).some(([a, b]) => segRect(a, b, n))) warnings.push(`Edge ${e.from} -> ${e.to} passes through node "${n.id}". Try direction "${spec.direction === 'right' ? 'down' : 'right'}", reorder nodes, or put related nodes in a group.`);
     }
   }
-  let crossings = 0;
-  for (let i = 0; i < L.edges.length; i++)
-    for (let j = i + 1; j < L.edges.length; j++)
-      for (const [a, b] of segs(L.edges[i].points))
-        for (const [c, d] of segs(L.edges[j].points)) if (segSeg(a, b, c, d)) crossings++;
+  const crossings = countCrossings(L.edges);
   if (crossings > Math.max(2, L.edges.length / 4)) warnings.push(`${crossings} edge crossings. Reorder nodes in the spec (order is respected), group related nodes, or split the diagram.`);
 
   for (let i = 0; i < L.edges.length; i++)

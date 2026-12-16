@@ -22,3 +22,20 @@ export function sharedLength([a, b], [c, d]) {
   if (hor(a, b) && hor(c, d) && Math.abs(a.y - c.y) < 0.5 && !(vert(a, b) || vert(c, d))) return span(a.x, b.x, c.x, d.x);
   return 0;
 }
+
+/** True when segments a-b and c-d cross at an inner point. */
+export function segSeg(a, b, c, d) {
+  const o = (p, q, r) => Math.sign((q.y - p.y) * (r.x - q.x) - (q.x - p.x) * (r.y - q.y));
+  const o1 = o(a, b, c), o2 = o(a, b, d), o3 = o(c, d, a), o4 = o(c, d, b);
+  return o1 * o2 < 0 && o3 * o4 < 0;
+}
+
+/** Number of places where two different edges cross. */
+export function countCrossings(edges) {
+  let n = 0;
+  for (let i = 0; i < edges.length; i++)
+    for (let j = i + 1; j < edges.length; j++)
+      for (const [a, b] of segs(edges[i].points))
+        for (const [c, d] of segs(edges[j].points)) if (segSeg(a, b, c, d)) n++;
+  return n;
+}

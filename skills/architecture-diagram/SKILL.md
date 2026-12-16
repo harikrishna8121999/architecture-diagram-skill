@@ -130,7 +130,7 @@ Exit code 1 means spec errors. Each error names the field and lists valid values
 | Warning | Fix in the spec |
 |---|---|
 | very wide / very tall | change `direction`; or group nodes so layers get shorter |
-| edge passes through node | reorder `nodes` (the layout uses their order as a hint); change `direction`; group related nodes |
+| edge passes through node | reorder `nodes` (the layout keeps their order); change `direction`; group related nodes |
 | N edge crossings | reorder nodes so connected ones are adjacent; split the diagram |
 | label overlaps | shorten edge labels to 1-3 words; `"spacing": "roomy"` |
 | label wraps to N lines | shorten `label`; move detail to `sublabel` |
@@ -150,7 +150,8 @@ later changes.
 ## Design rules
 
 - Flow goes one way: requests left to right (`right`), layers top to bottom (`down`).
-- Order `nodes` in reading order. The layout uses that order as a hint inside each column.
+- Order `nodes` in reading order. The layout keeps that order inside each column, also inside groups. It only
+  drops the order when keeping it would add edge crossings.
 - Labels: nouns, 1-3 words ("Orders API"). Put technology in `sublabel` ("Node.js").
 - Edge labels: protocols or verbs, 1-3 words ("HTTPS", "publishes", "SQL"). Not every edge needs one.
 - Use `dashed` for async or optional flows, `step` numbers for a request sequence.

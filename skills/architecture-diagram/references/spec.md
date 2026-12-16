@@ -31,7 +31,7 @@ Validate without rendering: `node scripts/validate.mjs <spec.json>`.
 | `kind` | no | Colour role: `frontend backend data messaging infra security ai external user` |
 | `group` | no | Id of the group that contains the node |
 
-Order matters: the layout uses the order of `nodes` as a hint for their order inside each column (or row). Put nodes in reading order.
+Order matters: the layout keeps the order of `nodes` inside each column (or row), also inside groups. Put nodes in reading order. When the given order would add edge crossings, the layout picks its own order instead.
 
 ## Groups
 

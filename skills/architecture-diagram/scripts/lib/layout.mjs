@@ -4,7 +4,7 @@ import ELK from 'elkjs/lib/elk.bundled.js';
 import { measureNode, measureEdgeLabel, groupLabelHeight, LINE } from './measure.mjs';
 import { textWidth } from './text.mjs';
 import { groupStyle } from './render-svg.mjs';
-import { segs, segRect, sharedLength } from './geom.mjs';
+import { segs, segRect, sharedLength, countCrossings } from './geom.mjs';
 
 const DIR = { right: 'RIGHT', down: 'DOWN', left: 'LEFT', up: 'UP' };
 // Gaps in px. "normal" is tuned so labels on edges between layers have room.
@@ -16,7 +16,18 @@ const SPACING = {
   roomy: { node: 64, layer: 84, edge: 24 },
 };
 
+// ELK ignores node model order inside groups (INCLUDE_CHILDREN), so the spec order is passed
+// as start positions and kept with semi-interactive crossing minimisation. Keeping the order can
+// cost crossings when the spec order is poor: then the free layout wins.
 export async function layoutDiagram(spec, theme) {
+  const kept = await layoutOnce(spec, theme, true);
+  const c = countCrossings(kept.edges);
+  if (c === 0) return { ...kept, orderKept: true };
+  const free = await layoutOnce(spec, theme, false);
+  return countCrossings(free.edges) < c ? { ...free, orderKept: false } : { ...kept, orderKept: true };
+}
+
+async function layoutOnce(spec, theme, keepOrder) {
   const sp = SPACING[spec.spacing];
   const routing = (spec.routing || theme.edge.routing).toUpperCase();
   const gl = groupLabelHeight(theme);
@@ -43,9 +54,13 @@ export async function layoutDiagram(spec, theme) {
     const m = measureNode(n, theme);
     nodeInfo.set(n.id, m);
     const out = { id: n.id, width: m.w, height: m.h };
+    if (keepOrder) {
+      const p = spec.nodes.indexOf(n) * 1000; // same value on both axes, so it works in every direction
+      out.layoutOptions = { 'elk.position': `(${p}, ${p})` };
+    }
     const ps = portsOf.get(n.id);
     if (ps) {
-      out.layoutOptions = { 'elk.portConstraints': placement ? 'FIXED_POS' : 'FIXED_SIDE' };
+      out.layoutOptions = { ...out.layoutOptions, 'elk.portConstraints': placement ? 'FIXED_POS' : 'FIXED_SIDE' };
       out.ports = ps.map((p) => ({ id: p.id, ...(placement?.get(p.id) || { x: 0, y: 0 }), width: 0, height: 0, layoutOptions: { 'elk.port.side': p.side } }));
     }
     return out;
@@ -100,6 +115,7 @@ export async function layoutDiagram(spec, theme) {
   });
 
   const SHARED = ["elk.spacing.nodeNode","elk.layered.spacing.nodeNodeBetweenLayers","elk.spacing.edgeNode","elk.spacing.edgeEdge","elk.layered.spacing.edgeNodeBetweenLayers","elk.layered.spacing.edgeEdgeBetweenLayers","elk.spacing.edgeLabel","elk.spacing.componentComponent"];
+  if (keepOrder) SHARED.push('elk.layered.crossingMinimization.semiInteractive');
   const graph = {
     id: 'root',
     layoutOptions: {
@@ -121,7 +137,9 @@ export async function layoutDiagram(spec, theme) {
       // Only real cycles get an edge reversed; spec order picks which one (the edge back to an earlier node).
       'elk.layered.cycleBreaking.strategy': 'GREEDY_MODEL_ORDER',
       // Keep the spec's node order inside each layer, so reordering nodes is a reliable fix.
+      // (Model order only works at the top level; inside groups, keepOrder uses positions instead.)
       'elk.layered.crossingMinimization.forceNodeModelOrder': 'true',
+      ...(keepOrder ? { 'elk.layered.crossingMinimization.semiInteractive': 'true' } : {}),
       'elk.layered.thoroughness': '30',
       'elk.padding': '[top=0,left=0,bottom=0,right=0]',
     },
