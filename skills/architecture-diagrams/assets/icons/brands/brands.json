@@ -1,0 +1,590 @@
+{
+ "postgresql": {
+  "title": "PostgreSQL",
+  "hex": "#4169E1"
+ },
+ "mysql": {
+  "title": "MySQL",
+  "hex": "#4479A1"
+ },
+ "mongodb": {
+  "title": "MongoDB",
+  "hex": "#47A248"
+ },
+ "redis": {
+  "title": "Redis",
+  "hex": "#FF4438"
+ },
+ "apachekafka": {
+  "title": "Apache Kafka",
+  "hex": "#231F20"
+ },
+ "rabbitmq": {
+  "title": "RabbitMQ",
+  "hex": "#FF6600"
+ },
+ "elasticsearch": {
+  "title": "Elasticsearch",
+  "hex": "#005571"
+ },
+ "opensearch": {
+  "title": "OpenSearch",
+  "hex": "#005EB8"
+ },
+ "nginx": {
+  "title": "NGINX",
+  "hex": "#009639"
+ },
+ "docker": {
+  "title": "Docker",
+  "hex": "#6172FF"
+ },
+ "kubernetes": {
+  "title": "Kubernetes",
+  "hex": "#326CE5"
+ },
+ "react": {
+  "title": "React",
+  "hex": "#61DAFB"
+ },
+ "nextdotjs": {
+  "title": "Next.js",
+  "hex": "#000000"
+ },
+ "vuedotjs": {
+  "title": "Vue.js",
+  "hex": "#4FC08D"
+ },
+ "angular": {
+  "title": "Angular",
+  "hex": "#0F0F11"
+ },
+ "svelte": {
+  "title": "Svelte",
+  "hex": "#FF3E00"
+ },
+ "nodedotjs": {
+  "title": "Node.js",
+  "hex": "#5FA04E"
+ },
+ "python": {
+  "title": "Python",
+  "hex": "#3776AB"
+ },
+ "go": {
+  "title": "Go",
+  "hex": "#00ADD8"
+ },
+ "rust": {
+  "title": "Rust",
+  "hex": "#000000"
+ },
+ "openjdk": {
+  "title": "OpenJDK",
+  "hex": "#000000"
+ },
+ "spring": {
+  "title": "Spring",
+  "hex": "#6DB33F"
+ },
+ "springboot": {
+  "title": "Spring Boot",
+  "hex": "#6DB33F"
+ },
+ "django": {
+  "title": "Django",
+  "hex": "#092E20"
+ },
+ "flask": {
+  "title": "Flask",
+  "hex": "#3BABC3"
+ },
+ "fastapi": {
+  "title": "FastAPI",
+  "hex": "#009688"
+ },
+ "express": {
+  "title": "Express",
+  "hex": "#0A0A0A"
+ },
+ "nestjs": {
+  "title": "NestJS",
+  "hex": "#E0234E"
+ },
+ "graphql": {
+  "title": "GraphQL",
+  "hex": "#E10098"
+ },
+ "apollographql": {
+  "title": "Apollo GraphQL",
+  "hex": "#311C87"
+ },
+ "stripe": {
+  "title": "Stripe",
+  "hex": "#635BFF"
+ },
+ "auth0": {
+  "title": "Auth0",
+  "hex": "#EB5424"
+ },
+ "okta": {
+  "title": "Okta",
+  "hex": "#007DC1"
+ },
+ "firebase": {
+  "title": "Firebase",
+  "hex": "#DD2C00"
+ },
+ "supabase": {
+  "title": "Supabase",
+  "hex": "#3FCF8E"
+ },
+ "vercel": {
+  "title": "Vercel",
+  "hex": "#000000"
+ },
+ "netlify": {
+  "title": "Netlify",
+  "hex": "#000000"
+ },
+ "cloudflare": {
+  "title": "Cloudflare",
+  "hex": "#F38020"
+ },
+ "cloudflareworkers": {
+  "title": "Cloudflare Workers",
+  "hex": "#F38020"
+ },
+ "github": {
+  "title": "GitHub",
+  "hex": "#181717"
+ },
+ "gitlab": {
+  "title": "GitLab",
+  "hex": "#FC6D26"
+ },
+ "githubactions": {
+  "title": "GitHub Actions",
+  "hex": "#2088FF"
+ },
+ "jenkins": {
+  "title": "Jenkins",
+  "hex": "#D24939"
+ },
+ "terraform": {
+  "title": "Terraform",
+  "hex": "#844FBA"
+ },
+ "ansible": {
+  "title": "Ansible",
+  "hex": "#EE0000"
+ },
+ "prometheus": {
+  "title": "Prometheus",
+  "hex": "#E6522C"
+ },
+ "grafana": {
+  "title": "Grafana",
+  "hex": "#F46800"
+ },
+ "datadog": {
+  "title": "Datadog",
+  "hex": "#632CA6"
+ },
+ "sentry": {
+  "title": "Sentry",
+  "hex": "#362D59"
+ },
+ "opentelemetry": {
+  "title": "OpenTelemetry",
+  "hex": "#000000"
+ },
+ "apachespark": {
+  "title": "Apache Spark",
+  "hex": "#E25A1C"
+ },
+ "apacheairflow": {
+  "title": "Apache Airflow",
+  "hex": "#017CEE"
+ },
+ "apacheflink": {
+  "title": "Apache Flink",
+  "hex": "#E6526F"
+ },
+ "snowflake": {
+  "title": "Snowflake",
+  "hex": "#29B5E8"
+ },
+ "databricks": {
+  "title": "Databricks",
+  "hex": "#FF3621"
+ },
+ "clickhouse": {
+  "title": "ClickHouse",
+  "hex": "#FFCC01"
+ },
+ "apachecassandra": {
+  "title": "Apache Cassandra",
+  "hex": "#1287B1"
+ },
+ "neo4j": {
+  "title": "Neo4j",
+  "hex": "#4581C3"
+ },
+ "sqlite": {
+  "title": "SQLite",
+  "hex": "#003B57"
+ },
+ "mariadb": {
+  "title": "MariaDB",
+  "hex": "#003545"
+ },
+ "cockroachlabs": {
+  "title": "Cockroach Labs",
+  "hex": "#6933FF"
+ },
+ "minio": {
+  "title": "MinIO",
+  "hex": "#C72E49"
+ },
+ "anthropic": {
+  "title": "Anthropic",
+  "hex": "#191919"
+ },
+ "claude": {
+  "title": "Claude",
+  "hex": "#D97757"
+ },
+ "huggingface": {
+  "title": "Hugging Face",
+  "hex": "#FFD21E"
+ },
+ "langchain": {
+  "title": "LangChain",
+  "hex": "#7FC8FF"
+ },
+ "ollama": {
+  "title": "Ollama",
+  "hex": "#000000"
+ },
+ "pytorch": {
+  "title": "PyTorch",
+  "hex": "#EE4C2C"
+ },
+ "tensorflow": {
+  "title": "TensorFlow",
+  "hex": "#FF6F00"
+ },
+ "jupyter": {
+  "title": "Jupyter",
+  "hex": "#F37626"
+ },
+ "mailchimp": {
+  "title": "MailChimp",
+  "hex": "#FFE01B"
+ },
+ "shopify": {
+  "title": "Shopify",
+  "hex": "#7AB55C"
+ },
+ "paypal": {
+  "title": "PayPal",
+  "hex": "#002991"
+ },
+ "android": {
+  "title": "Android",
+  "hex": "#3DDC84"
+ },
+ "apple": {
+  "title": "Apple",
+  "hex": "#000000"
+ },
+ "flutter": {
+  "title": "Flutter",
+  "hex": "#02569B"
+ },
+ "swift": {
+  "title": "Swift",
+  "hex": "#F05138"
+ },
+ "kotlin": {
+  "title": "Kotlin",
+  "hex": "#7F52FF"
+ },
+ "typescript": {
+  "title": "TypeScript",
+  "hex": "#3178C6"
+ },
+ "javascript": {
+  "title": "JavaScript",
+  "hex": "#F7DF1E"
+ },
+ "tailwindcss": {
+  "title": "Tailwind CSS",
+  "hex": "#06B6D4"
+ },
+ "vite": {
+  "title": "Vite",
+  "hex": "#9135FF"
+ },
+ "traefikproxy": {
+  "title": "Traefik Proxy",
+  "hex": "#24A1C1"
+ },
+ "envoyproxy": {
+  "title": "Envoy Proxy",
+  "hex": "#AC6199"
+ },
+ "istio": {
+  "title": "Istio",
+  "hex": "#466BB0"
+ },
+ "helm": {
+  "title": "Helm",
+  "hex": "#0F1689"
+ },
+ "argo": {
+  "title": "Argo",
+  "hex": "#EF7B4D"
+ },
+ "vault": {
+  "title": "Vault",
+  "hex": "#FFEC6E"
+ },
+ "consul": {
+  "title": "Consul",
+  "hex": "#F24C53"
+ },
+ "pulumi": {
+  "title": "Pulumi",
+  "hex": "#8A3391"
+ },
+ "googlecloud": {
+  "title": "Google Cloud",
+  "hex": "#4285F4"
+ },
+ "googlegemini": {
+  "title": "Google Gemini",
+  "hex": "#8E75B2"
+ },
+ "digitalocean": {
+  "title": "DigitalOcean",
+  "hex": "#0080FF"
+ },
+ "render": {
+  "title": "Render",
+  "hex": "#000000"
+ },
+ "railway": {
+  "title": "Railway",
+  "hex": "#0B0D0E"
+ },
+ "flydotio": {
+  "title": "Fly.io",
+  "hex": "#24175B"
+ },
+ "apachepulsar": {
+  "title": "Apache Pulsar",
+  "hex": "#188FFF"
+ },
+ "celery": {
+  "title": "Celery",
+  "hex": "#37814A"
+ },
+ "temporal": {
+  "title": "Temporal",
+  "hex": "#000000"
+ },
+ "keycloak": {
+  "title": "Keycloak",
+  "hex": "#4D4D4D"
+ },
+ "clerk": {
+  "title": "Clerk",
+  "hex": "#6C47FF"
+ },
+ "nginxproxymanager": {
+  "title": "Nginx Proxy Manager",
+  "hex": "#F15833"
+ },
+ "caddy": {
+  "title": "Caddy",
+  "hex": "#1F88C0"
+ },
+ "linux": {
+  "title": "Linux",
+  "hex": "#FCC624"
+ },
+ "ubuntu": {
+  "title": "Ubuntu",
+  "hex": "#E95420"
+ },
+ "debian": {
+  "title": "Debian",
+  "hex": "#A81D33"
+ },
+ "googlechrome": {
+  "title": "Google Chrome",
+  "hex": "#4285F4"
+ },
+ "safari": {
+  "title": "Safari",
+  "hex": "#006CFF"
+ },
+ "firefoxbrowser": {
+  "title": "Firefox Browser",
+  "hex": "#FF7139"
+ },
+ "postman": {
+  "title": "Postman",
+  "hex": "#FF6C37"
+ },
+ "swagger": {
+  "title": "Swagger",
+  "hex": "#85EA2D"
+ },
+ "openapiinitiative": {
+  "title": "OpenAPI Initiative",
+  "hex": "#6BA539"
+ },
+ "socketdotio": {
+  "title": "Socket.io",
+  "hex": "#010101"
+ },
+ "trpc": {
+  "title": "tRPC",
+  "hex": "#2596BE"
+ },
+ "prisma": {
+  "title": "Prisma",
+  "hex": "#2D3748"
+ },
+ "drizzle": {
+  "title": "Drizzle",
+  "hex": "#C5F74F"
+ },
+ "sequelize": {
+  "title": "Sequelize",
+  "hex": "#52B0E7"
+ },
+ "hasura": {
+  "title": "Hasura",
+  "hex": "#1EB4D4"
+ },
+ "appwrite": {
+  "title": "Appwrite",
+  "hex": "#FD366E"
+ },
+ "pocketbase": {
+  "title": "PocketBase",
+  "hex": "#B8DBE4"
+ },
+ "upstash": {
+  "title": "Upstash",
+  "hex": "#00E9A3"
+ },
+ "planetscale": {
+  "title": "PlanetScale",
+  "hex": "#000000"
+ },
+ "neon": {
+  "title": "Neon",
+  "hex": "#34D59A"
+ },
+ "turso": {
+  "title": "Turso",
+  "hex": "#4FF8D2"
+ },
+ "qdrant": {
+  "title": "Qdrant",
+  "hex": "#DC244C"
+ },
+ "milvus": {
+  "title": "Milvus",
+  "hex": "#00A1EA"
+ },
+ "mlflow": {
+  "title": "MLflow",
+  "hex": "#0194E2"
+ },
+ "ray": {
+  "title": "Ray",
+  "hex": "#028CF0"
+ },
+ "apachenifi": {
+  "title": "Apache NiFi",
+  "hex": "#728E9B"
+ },
+ "airbyte": {
+  "title": "Airbyte",
+  "hex": "#615EFF"
+ },
+ "mixpanel": {
+  "title": "Mixpanel",
+  "hex": "#7856FF"
+ },
+ "posthog": {
+  "title": "PostHog",
+  "hex": "#000000"
+ },
+ "googleanalytics": {
+  "title": "Google Analytics",
+  "hex": "#E37400"
+ },
+ "cloudinary": {
+  "title": "Cloudinary",
+  "hex": "#3448C5"
+ },
+ "algolia": {
+  "title": "Algolia",
+  "hex": "#003DFF"
+ },
+ "meilisearch": {
+  "title": "Meilisearch",
+  "hex": "#FF5CAA"
+ },
+ "resend": {
+  "title": "Resend",
+  "hex": "#000000"
+ },
+ "mailgun": {
+  "title": "Mailgun",
+  "hex": "#F06B66"
+ },
+ "discord": {
+  "title": "Discord",
+  "hex": "#5865F2"
+ },
+ "telegram": {
+  "title": "Telegram",
+  "hex": "#26A5E4"
+ },
+ "whatsapp": {
+  "title": "WhatsApp",
+  "hex": "#25D366"
+ },
+ "zoom": {
+  "title": "Zoom",
+  "hex": "#0B5CFF"
+ },
+ "figma": {
+  "title": "Figma",
+  "hex": "#F24E1E"
+ },
+ "notion": {
+  "title": "Notion",
+  "hex": "#000000"
+ },
+ "jira": {
+  "title": "Jira",
+  "hex": "#0052CC"
+ },
+ "confluence": {
+  "title": "Confluence",
+  "hex": "#172B4D"
+ },
+ "linear": {
+  "title": "Linear",
+  "hex": "#5E6AD2"
+ }
+}

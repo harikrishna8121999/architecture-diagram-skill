@@ -1,0 +1,72 @@
+{
+  "name": "whiteboard",
+  "label": "Whiteboard",
+  "description": "Workshop look: coloured sticky notes, marker font, dotted board (Miro-like).",
+  "background": "#f5f5f3",
+  "grid": {
+    "type": "dots",
+    "size": 24,
+    "color": "#d4d4d0"
+  },
+  "font": {
+    "file": "PatrickHand.ttf",
+    "family": "Patrick Hand",
+    "fallback": "'Segoe Print', cursive",
+    "webfont": "Patrick+Hand",
+    "size": 17,
+    "color": "#1a1a1a",
+    "muted": "#4a4a4a",
+    "titleSize": 28,
+    "weight": 400
+  },
+  "rough": null,
+  "node": {
+    "style": "sticky",
+    "minWidth": 130,
+    "maxWidth": 170,
+    "padding": 14,
+    "radius": 3,
+    "fill": "kind",
+    "stroke": "none",
+    "strokeWidth": 0,
+    "shadow": true,
+    "iconSize": 22,
+    "iconBox": "plain",
+    "iconTint": "text"
+  },
+  "edge": {
+    "color": "#1a1a1a",
+    "width": 2,
+    "routing": "ORTHOGONAL",
+    "cornerRadius": 22,
+    "arrow": "triangle",
+    "labelBg": "#f5f5f3",
+    "labelBorder": null,
+    "labelColor": "#1a1a1a",
+    "labelSize": 15
+  },
+  "group": {
+    "fill": "#ffffff",
+    "stroke": "#d4d4d0",
+    "strokeWidth": 1,
+    "dash": "",
+    "radius": 4,
+    "labelColor": "#6b6b6b",
+    "labelSize": 15,
+    "tintFill": false,
+    "labelOutside": true
+  },
+  "vendorGroups": false,
+  "palette": {
+    "frontend": "#a6ccf5",
+    "backend": "#d5f692",
+    "data": "#c9b8f5",
+    "messaging": "#ffcd8f",
+    "infra": "#fff9b1",
+    "security": "#ffa6a6",
+    "ai": "#f5d0e6",
+    "external": "#e6e6e6",
+    "user": "#b5e3e8",
+    "default": "#fff9b1"
+  }
+}

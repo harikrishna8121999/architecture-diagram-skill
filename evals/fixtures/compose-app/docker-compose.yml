@@ -1,0 +1,19 @@
+services:
+  web:
+    image: nginx:1.27
+    ports: ["443:443"]
+    depends_on: [api]
+  api:
+    build: ./api
+    environment:
+      DATABASE_URL: postgres://app@postgres/app
+      REDIS_URL: redis://redis:6379
+    depends_on: [postgres, redis]
+  worker:
+    build: ./worker
+    command: node worker.js
+    depends_on: [redis, postgres]
+  postgres:
+    image: postgres:17
+  redis:
+    image: redis:7

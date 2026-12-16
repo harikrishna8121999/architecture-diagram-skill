@@ -1,0 +1,71 @@
+{
+  "name": "clean",
+  "label": "Clean",
+  "description": "Modern SaaS look: white cards, soft shadows, rounded corners, orthogonal arrows (Eraser-like).",
+  "background": "#ffffff",
+  "grid": {
+    "type": "dots",
+    "size": 22,
+    "color": "#e5e7eb"
+  },
+  "font": {
+    "file": "Inter-400.ttf",
+    "family": "Inter",
+    "fallback": "'Segoe UI', system-ui, -apple-system, sans-serif",
+    "webfont": "Inter:wght@400;500;600;700",
+    "size": 13,
+    "color": "#0f172a",
+    "muted": "#64748b",
+    "titleSize": 22,
+    "weight": 600
+  },
+  "rough": null,
+  "node": {
+    "style": "card",
+    "minWidth": 150,
+    "maxWidth": 240,
+    "padding": 14,
+    "radius": 12,
+    "fill": "#ffffff",
+    "stroke": "#e2e8f0",
+    "strokeWidth": 1,
+    "shadow": true,
+    "iconSize": 22,
+    "iconBox": "badge",
+    "iconTint": "kind"
+  },
+  "edge": {
+    "color": "#94a3b8",
+    "width": 1.5,
+    "routing": "ORTHOGONAL",
+    "cornerRadius": 10,
+    "arrow": "triangle",
+    "labelBg": "#ffffff",
+    "labelBorder": "#e2e8f0",
+    "labelColor": "#475569",
+    "labelSize": 11
+  },
+  "group": {
+    "fill": "#f8fafc",
+    "stroke": "#cbd5e1",
+    "strokeWidth": 1,
+    "dash": "",
+    "radius": 16,
+    "labelColor": "#475569",
+    "labelSize": 12,
+    "tintFill": true
+  },
+  "vendorGroups": true,
+  "palette": {
+    "frontend": "#0ea5e9",
+    "backend": "#10b981",
+    "data": "#8b5cf6",
+    "messaging": "#f97316",
+    "infra": "#f59e0b",
+    "security": "#f43f5e",
+    "ai": "#ec4899",
+    "external": "#64748b",
+    "user": "#6366f1",
+    "default": "#64748b"
+  }
+}

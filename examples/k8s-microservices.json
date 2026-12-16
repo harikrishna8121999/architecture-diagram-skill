@@ -1,0 +1,126 @@
+{
+  "title": "Shop on Kubernetes",
+  "subtitle": "Ingress, three services, managed data stores",
+  "theme": "clean",
+  "direction": "right",
+  "legend": true,
+  "groups": [
+    {
+      "id": "cluster",
+      "label": "GKE cluster",
+      "type": "k8s-cluster"
+    },
+    {
+      "id": "ns",
+      "label": "namespace: shop",
+      "type": "k8s-namespace",
+      "parent": "cluster"
+    },
+    {
+      "id": "data",
+      "label": "Managed data",
+      "type": "zone",
+      "color": "purple"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "users",
+      "label": "Shoppers",
+      "icon": "users",
+      "kind": "user"
+    },
+    {
+      "id": "ing",
+      "label": "Ingress",
+      "sublabel": "NGINX",
+      "icon": "nginx",
+      "kind": "infra",
+      "group": "ns"
+    },
+    {
+      "id": "web",
+      "label": "Storefront",
+      "sublabel": "Next.js",
+      "icon": "nextjs",
+      "kind": "frontend",
+      "group": "ns"
+    },
+    {
+      "id": "cart",
+      "label": "Cart service",
+      "sublabel": "Go",
+      "icon": "go",
+      "kind": "backend",
+      "group": "ns"
+    },
+    {
+      "id": "orders",
+      "label": "Orders service",
+      "sublabel": "Java / Spring",
+      "icon": "springboot",
+      "kind": "backend",
+      "group": "ns"
+    },
+    {
+      "id": "redis",
+      "label": "Cart cache",
+      "sublabel": "Redis",
+      "icon": "redis",
+      "kind": "data",
+      "group": "data"
+    },
+    {
+      "id": "pg",
+      "label": "Orders DB",
+      "sublabel": "PostgreSQL",
+      "icon": "postgres",
+      "kind": "data",
+      "group": "data"
+    },
+    {
+      "id": "kafka",
+      "label": "Order events",
+      "sublabel": "Kafka",
+      "icon": "kafka",
+      "kind": "messaging",
+      "group": "data"
+    }
+  ],
+  "edges": [
+    {
+      "from": "users",
+      "to": "ing",
+      "label": "HTTPS"
+    },
+    {
+      "from": "ing",
+      "to": "web"
+    },
+    {
+      "from": "web",
+      "to": "cart",
+      "label": "gRPC"
+    },
+    {
+      "from": "web",
+      "to": "orders",
+      "label": "REST"
+    },
+    {
+      "from": "cart",
+      "to": "redis"
+    },
+    {
+      "from": "orders",
+      "to": "pg",
+      "label": "SQL"
+    },
+    {
+      "from": "orders",
+      "to": "kafka",
+      "label": "order.created",
+      "style": "dashed"
+    }
+  ]
+}

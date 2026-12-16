@@ -1,0 +1,74 @@
+{
+  "name": "sketch",
+  "label": "Sketch",
+  "description": "Hand-drawn look: rough lines, hand-written font, pastel fills (Excalidraw-like).",
+  "background": "#ffffff",
+  "grid": null,
+  "font": {
+    "file": "ArchitectsDaughter.ttf",
+    "family": "Architects Daughter",
+    "fallback": "'Comic Sans MS', cursive",
+    "webfont": "Architects+Daughter",
+    "size": 15,
+    "color": "#1e1e1e",
+    "muted": "#555555",
+    "titleSize": 26,
+    "weight": 400
+  },
+  "rough": {
+    "roughness": 1.1,
+    "bowing": 1,
+    "fillStyle": "hachure",
+    "hachureGap": 7,
+    "hachureAngle": -41,
+    "fillWeight": 0.9
+  },
+  "node": {
+    "style": "card",
+    "minWidth": 150,
+    "maxWidth": 230,
+    "padding": 14,
+    "radius": 10,
+    "fill": "kind-pastel",
+    "stroke": "#1e1e1e",
+    "strokeWidth": 1.6,
+    "shadow": false,
+    "iconSize": 24,
+    "iconBox": "plain",
+    "iconTint": "text"
+  },
+  "edge": {
+    "color": "#1e1e1e",
+    "width": 1.5,
+    "routing": "POLYLINE",
+    "cornerRadius": 0,
+    "arrow": "open",
+    "labelBg": "#ffffff",
+    "labelBorder": null,
+    "labelColor": "#1e1e1e",
+    "labelSize": 14
+  },
+  "group": {
+    "fill": "none",
+    "stroke": "#868e96",
+    "strokeWidth": 1.4,
+    "dash": "8 6",
+    "radius": 14,
+    "labelColor": "#495057",
+    "labelSize": 16,
+    "tintFill": false
+  },
+  "vendorGroups": false,
+  "palette": {
+    "frontend": "#a5d8ff",
+    "backend": "#b2f2bb",
+    "data": "#d0bfff",
+    "messaging": "#ffd8a8",
+    "infra": "#ffec99",
+    "security": "#ffc9c9",
+    "ai": "#fcc2d7",
+    "external": "#e9ecef",
+    "user": "#bac8ff",
+    "default": "#e9ecef"
+  }
+}

@@ -1,0 +1,2164 @@
+{
+ "version": 1,
+ "icons": {
+  "generic:activity": {
+   "file": "generic/activity.svg",
+   "title": "Activity",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:anchor": {
+   "file": "generic/anchor.svg",
+   "title": "Anchor",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:antenna": {
+   "file": "generic/antenna.svg",
+   "title": "Antenna",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:app-window": {
+   "file": "generic/app-window.svg",
+   "title": "App Window",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:archive": {
+   "file": "generic/archive.svg",
+   "title": "Archive",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:at-sign": {
+   "file": "generic/at-sign.svg",
+   "title": "At Sign",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:banknote": {
+   "file": "generic/banknote.svg",
+   "title": "Banknote",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:battery": {
+   "file": "generic/battery.svg",
+   "title": "Battery",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:bell": {
+   "file": "generic/bell.svg",
+   "title": "Bell",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:book-open": {
+   "file": "generic/book-open.svg",
+   "title": "Book Open",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:bookmark": {
+   "file": "generic/bookmark.svg",
+   "title": "Bookmark",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:bot": {
+   "file": "generic/bot.svg",
+   "title": "Bot",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:box": {
+   "file": "generic/box.svg",
+   "title": "Box",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:boxes": {
+   "file": "generic/boxes.svg",
+   "title": "Boxes",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:brain": {
+   "file": "generic/brain.svg",
+   "title": "Brain",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:bug": {
+   "file": "generic/bug.svg",
+   "title": "Bug",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:building": {
+   "file": "generic/building.svg",
+   "title": "Building",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:cable": {
+   "file": "generic/cable.svg",
+   "title": "Cable",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:calculator": {
+   "file": "generic/calculator.svg",
+   "title": "Calculator",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:calendar": {
+   "file": "generic/calendar.svg",
+   "title": "Calendar",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:camera": {
+   "file": "generic/camera.svg",
+   "title": "Camera",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:car": {
+   "file": "generic/car.svg",
+   "title": "Car",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:cast": {
+   "file": "generic/cast.svg",
+   "title": "Cast",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:chart-bar": {
+   "file": "generic/chart-bar.svg",
+   "title": "Chart Bar",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:chart-line": {
+   "file": "generic/chart-line.svg",
+   "title": "Chart Line",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:chart-pie": {
+   "file": "generic/chart-pie.svg",
+   "title": "Chart Pie",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:circle-check": {
+   "file": "generic/circle-check.svg",
+   "title": "Circle Check",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:circle-help": {
+   "file": "generic/circle-help.svg",
+   "title": "Circle Help",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:circle-x": {
+   "file": "generic/circle-x.svg",
+   "title": "Circle X",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:clipboard": {
+   "file": "generic/clipboard.svg",
+   "title": "Clipboard",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:clock": {
+   "file": "generic/clock.svg",
+   "title": "Clock",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:cloud-cog": {
+   "file": "generic/cloud-cog.svg",
+   "title": "Cloud Cog",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:cloud-upload": {
+   "file": "generic/cloud-upload.svg",
+   "title": "Cloud Upload",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:cloud": {
+   "file": "generic/cloud.svg",
+   "title": "Cloud",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:code": {
+   "file": "generic/code.svg",
+   "title": "Code",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:cog": {
+   "file": "generic/cog.svg",
+   "title": "Cog",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:compass": {
+   "file": "generic/compass.svg",
+   "title": "Compass",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:contact": {
+   "file": "generic/contact.svg",
+   "title": "Contact",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:container": {
+   "file": "generic/container.svg",
+   "title": "Container",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:copy": {
+   "file": "generic/copy.svg",
+   "title": "Copy",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:cpu": {
+   "file": "generic/cpu.svg",
+   "title": "Cpu",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:credit-card": {
+   "file": "generic/credit-card.svg",
+   "title": "Credit Card",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:database-zap": {
+   "file": "generic/database-zap.svg",
+   "title": "Database Zap",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:database": {
+   "file": "generic/database.svg",
+   "title": "Database",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:download": {
+   "file": "generic/download.svg",
+   "title": "Download",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:earth": {
+   "file": "generic/earth.svg",
+   "title": "Earth",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:eye": {
+   "file": "generic/eye.svg",
+   "title": "Eye",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:factory": {
+   "file": "generic/factory.svg",
+   "title": "Factory",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:file-text": {
+   "file": "generic/file-text.svg",
+   "title": "File Text",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:file": {
+   "file": "generic/file.svg",
+   "title": "File",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:film": {
+   "file": "generic/film.svg",
+   "title": "Film",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:filter": {
+   "file": "generic/filter.svg",
+   "title": "Filter",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:fingerprint": {
+   "file": "generic/fingerprint.svg",
+   "title": "Fingerprint",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:flag": {
+   "file": "generic/flag.svg",
+   "title": "Flag",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:flask-conical": {
+   "file": "generic/flask-conical.svg",
+   "title": "Flask Conical",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:folder": {
+   "file": "generic/folder.svg",
+   "title": "Folder",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:gamepad-2": {
+   "file": "generic/gamepad-2.svg",
+   "title": "Gamepad 2",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:gauge": {
+   "file": "generic/gauge.svg",
+   "title": "Gauge",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:gift": {
+   "file": "generic/gift.svg",
+   "title": "Gift",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:git-branch": {
+   "file": "generic/git-branch.svg",
+   "title": "Git Branch",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:globe-lock": {
+   "file": "generic/globe-lock.svg",
+   "title": "Globe Lock",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:globe": {
+   "file": "generic/globe.svg",
+   "title": "Globe",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:hammer": {
+   "file": "generic/hammer.svg",
+   "title": "Hammer",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:hard-drive": {
+   "file": "generic/hard-drive.svg",
+   "title": "Hard Drive",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:hash": {
+   "file": "generic/hash.svg",
+   "title": "Hash",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:headphones": {
+   "file": "generic/headphones.svg",
+   "title": "Headphones",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:heart": {
+   "file": "generic/heart.svg",
+   "title": "Heart",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:hospital": {
+   "file": "generic/hospital.svg",
+   "title": "Hospital",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:hourglass": {
+   "file": "generic/hourglass.svg",
+   "title": "Hourglass",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:house": {
+   "file": "generic/house.svg",
+   "title": "House",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:id-card": {
+   "file": "generic/id-card.svg",
+   "title": "Id Card",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:image": {
+   "file": "generic/image.svg",
+   "title": "Image",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:inbox": {
+   "file": "generic/inbox.svg",
+   "title": "Inbox",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:info": {
+   "file": "generic/info.svg",
+   "title": "Info",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:key-round": {
+   "file": "generic/key-round.svg",
+   "title": "Key Round",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:key": {
+   "file": "generic/key.svg",
+   "title": "Key",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:landmark": {
+   "file": "generic/landmark.svg",
+   "title": "Landmark",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:laptop": {
+   "file": "generic/laptop.svg",
+   "title": "Laptop",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:layers": {
+   "file": "generic/layers.svg",
+   "title": "Layers",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:layout-dashboard": {
+   "file": "generic/layout-dashboard.svg",
+   "title": "Layout Dashboard",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:lightbulb": {
+   "file": "generic/lightbulb.svg",
+   "title": "Lightbulb",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:link": {
+   "file": "generic/link.svg",
+   "title": "Link",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:list-checks": {
+   "file": "generic/list-checks.svg",
+   "title": "List Checks",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:list-ordered": {
+   "file": "generic/list-ordered.svg",
+   "title": "List Ordered",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:list": {
+   "file": "generic/list.svg",
+   "title": "List",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:lock": {
+   "file": "generic/lock.svg",
+   "title": "Lock",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:log-in": {
+   "file": "generic/log-in.svg",
+   "title": "Log In",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:mail": {
+   "file": "generic/mail.svg",
+   "title": "Mail",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:map-pin": {
+   "file": "generic/map-pin.svg",
+   "title": "Map Pin",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:map": {
+   "file": "generic/map.svg",
+   "title": "Map",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:memory-stick": {
+   "file": "generic/memory-stick.svg",
+   "title": "Memory Stick",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:merge": {
+   "file": "generic/merge.svg",
+   "title": "Merge",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:message-circle": {
+   "file": "generic/message-circle.svg",
+   "title": "Message Circle",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:message-square": {
+   "file": "generic/message-square.svg",
+   "title": "Message Square",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:mic": {
+   "file": "generic/mic.svg",
+   "title": "Mic",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:monitor": {
+   "file": "generic/monitor.svg",
+   "title": "Monitor",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:music": {
+   "file": "generic/music.svg",
+   "title": "Music",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:navigation": {
+   "file": "generic/navigation.svg",
+   "title": "Navigation",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:network": {
+   "file": "generic/network.svg",
+   "title": "Network",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:notebook-pen": {
+   "file": "generic/notebook-pen.svg",
+   "title": "Notebook Pen",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:package-check": {
+   "file": "generic/package-check.svg",
+   "title": "Package Check",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:package": {
+   "file": "generic/package.svg",
+   "title": "Package",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:palette": {
+   "file": "generic/palette.svg",
+   "title": "Palette",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:pen-tool": {
+   "file": "generic/pen-tool.svg",
+   "title": "Pen Tool",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:phone": {
+   "file": "generic/phone.svg",
+   "title": "Phone",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:plane": {
+   "file": "generic/plane.svg",
+   "title": "Plane",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:play": {
+   "file": "generic/play.svg",
+   "title": "Play",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:plug": {
+   "file": "generic/plug.svg",
+   "title": "Plug",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:power": {
+   "file": "generic/power.svg",
+   "title": "Power",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:printer": {
+   "file": "generic/printer.svg",
+   "title": "Printer",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:puzzle": {
+   "file": "generic/puzzle.svg",
+   "title": "Puzzle",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:qr-code": {
+   "file": "generic/qr-code.svg",
+   "title": "Qr Code",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:radio": {
+   "file": "generic/radio.svg",
+   "title": "Radio",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:receipt": {
+   "file": "generic/receipt.svg",
+   "title": "Receipt",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:refresh-cw": {
+   "file": "generic/refresh-cw.svg",
+   "title": "Refresh Cw",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:repeat": {
+   "file": "generic/repeat.svg",
+   "title": "Repeat",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:rocket": {
+   "file": "generic/rocket.svg",
+   "title": "Rocket",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:router": {
+   "file": "generic/router.svg",
+   "title": "Router",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:rss": {
+   "file": "generic/rss.svg",
+   "title": "Rss",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:satellite": {
+   "file": "generic/satellite.svg",
+   "title": "Satellite",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:scale": {
+   "file": "generic/scale.svg",
+   "title": "Scale",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:scan": {
+   "file": "generic/scan.svg",
+   "title": "Scan",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:school": {
+   "file": "generic/school.svg",
+   "title": "School",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:search": {
+   "file": "generic/search.svg",
+   "title": "Search",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:send": {
+   "file": "generic/send.svg",
+   "title": "Send",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:server-cog": {
+   "file": "generic/server-cog.svg",
+   "title": "Server Cog",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:server": {
+   "file": "generic/server.svg",
+   "title": "Server",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:settings": {
+   "file": "generic/settings.svg",
+   "title": "Settings",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:share-2": {
+   "file": "generic/share-2.svg",
+   "title": "Share 2",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:sheet": {
+   "file": "generic/sheet.svg",
+   "title": "Sheet",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:shield-alert": {
+   "file": "generic/shield-alert.svg",
+   "title": "Shield Alert",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:shield-check": {
+   "file": "generic/shield-check.svg",
+   "title": "Shield Check",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:shield": {
+   "file": "generic/shield.svg",
+   "title": "Shield",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:ship": {
+   "file": "generic/ship.svg",
+   "title": "Ship",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:shopping-cart": {
+   "file": "generic/shopping-cart.svg",
+   "title": "Shopping Cart",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:smartphone": {
+   "file": "generic/smartphone.svg",
+   "title": "Smartphone",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:sparkles": {
+   "file": "generic/sparkles.svg",
+   "title": "Sparkles",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:split": {
+   "file": "generic/split.svg",
+   "title": "Split",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:star": {
+   "file": "generic/star.svg",
+   "title": "Star",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:store": {
+   "file": "generic/store.svg",
+   "title": "Store",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:table": {
+   "file": "generic/table.svg",
+   "title": "Table",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:tablet": {
+   "file": "generic/tablet.svg",
+   "title": "Tablet",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:tag": {
+   "file": "generic/tag.svg",
+   "title": "Tag",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:tags": {
+   "file": "generic/tags.svg",
+   "title": "Tags",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:terminal": {
+   "file": "generic/terminal.svg",
+   "title": "Terminal",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:test-tube": {
+   "file": "generic/test-tube.svg",
+   "title": "Test Tube",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:thumbs-up": {
+   "file": "generic/thumbs-up.svg",
+   "title": "Thumbs Up",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:ticket": {
+   "file": "generic/ticket.svg",
+   "title": "Ticket",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:timer": {
+   "file": "generic/timer.svg",
+   "title": "Timer",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:train-front": {
+   "file": "generic/train-front.svg",
+   "title": "Train Front",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:trash-2": {
+   "file": "generic/trash-2.svg",
+   "title": "Trash 2",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:triangle-alert": {
+   "file": "generic/triangle-alert.svg",
+   "title": "Triangle Alert",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:truck": {
+   "file": "generic/truck.svg",
+   "title": "Truck",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:tv": {
+   "file": "generic/tv.svg",
+   "title": "Tv",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:type": {
+   "file": "generic/type.svg",
+   "title": "Type",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:upload": {
+   "file": "generic/upload.svg",
+   "title": "Upload",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:user-check": {
+   "file": "generic/user-check.svg",
+   "title": "User Check",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:user-cog": {
+   "file": "generic/user-cog.svg",
+   "title": "User Cog",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:user-plus": {
+   "file": "generic/user-plus.svg",
+   "title": "User Plus",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:user": {
+   "file": "generic/user.svg",
+   "title": "User",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:users": {
+   "file": "generic/users.svg",
+   "title": "Users",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:video": {
+   "file": "generic/video.svg",
+   "title": "Video",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:wallet": {
+   "file": "generic/wallet.svg",
+   "title": "Wallet",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:warehouse": {
+   "file": "generic/warehouse.svg",
+   "title": "Warehouse",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:webhook": {
+   "file": "generic/webhook.svg",
+   "title": "Webhook",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:wifi": {
+   "file": "generic/wifi.svg",
+   "title": "Wifi",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:workflow": {
+   "file": "generic/workflow.svg",
+   "title": "Workflow",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:wrench": {
+   "file": "generic/wrench.svg",
+   "title": "Wrench",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "generic:zap": {
+   "file": "generic/zap.svg",
+   "title": "Zap",
+   "set": "generic",
+   "tint": "stroke"
+  },
+  "brands:airbyte": {
+   "file": "brands/airbyte.svg",
+   "title": "Airbyte",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#615EFF"
+  },
+  "brands:algolia": {
+   "file": "brands/algolia.svg",
+   "title": "Algolia",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#003DFF"
+  },
+  "brands:android": {
+   "file": "brands/android.svg",
+   "title": "Android",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#3DDC84"
+  },
+  "brands:angular": {
+   "file": "brands/angular.svg",
+   "title": "Angular",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#0F0F11"
+  },
+  "brands:ansible": {
+   "file": "brands/ansible.svg",
+   "title": "Ansible",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#EE0000"
+  },
+  "brands:anthropic": {
+   "file": "brands/anthropic.svg",
+   "title": "Anthropic",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#191919"
+  },
+  "brands:apacheairflow": {
+   "file": "brands/apacheairflow.svg",
+   "title": "Apache Airflow",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#017CEE"
+  },
+  "brands:apachecassandra": {
+   "file": "brands/apachecassandra.svg",
+   "title": "Apache Cassandra",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#1287B1"
+  },
+  "brands:apacheflink": {
+   "file": "brands/apacheflink.svg",
+   "title": "Apache Flink",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#E6526F"
+  },
+  "brands:apachekafka": {
+   "file": "brands/apachekafka.svg",
+   "title": "Apache Kafka",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#231F20"
+  },
+  "brands:apachenifi": {
+   "file": "brands/apachenifi.svg",
+   "title": "Apache NiFi",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#728E9B"
+  },
+  "brands:apachepulsar": {
+   "file": "brands/apachepulsar.svg",
+   "title": "Apache Pulsar",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#188FFF"
+  },
+  "brands:apachespark": {
+   "file": "brands/apachespark.svg",
+   "title": "Apache Spark",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#E25A1C"
+  },
+  "brands:apollographql": {
+   "file": "brands/apollographql.svg",
+   "title": "Apollo GraphQL",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#311C87"
+  },
+  "brands:apple": {
+   "file": "brands/apple.svg",
+   "title": "Apple",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:appwrite": {
+   "file": "brands/appwrite.svg",
+   "title": "Appwrite",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FD366E"
+  },
+  "brands:argo": {
+   "file": "brands/argo.svg",
+   "title": "Argo",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#EF7B4D"
+  },
+  "brands:auth0": {
+   "file": "brands/auth0.svg",
+   "title": "Auth0",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#EB5424"
+  },
+  "brands:caddy": {
+   "file": "brands/caddy.svg",
+   "title": "Caddy",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#1F88C0"
+  },
+  "brands:celery": {
+   "file": "brands/celery.svg",
+   "title": "Celery",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#37814A"
+  },
+  "brands:claude": {
+   "file": "brands/claude.svg",
+   "title": "Claude",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#D97757"
+  },
+  "brands:clerk": {
+   "file": "brands/clerk.svg",
+   "title": "Clerk",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#6C47FF"
+  },
+  "brands:clickhouse": {
+   "file": "brands/clickhouse.svg",
+   "title": "ClickHouse",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FFCC01"
+  },
+  "brands:cloudflare": {
+   "file": "brands/cloudflare.svg",
+   "title": "Cloudflare",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#F38020"
+  },
+  "brands:cloudflareworkers": {
+   "file": "brands/cloudflareworkers.svg",
+   "title": "Cloudflare Workers",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#F38020"
+  },
+  "brands:cloudinary": {
+   "file": "brands/cloudinary.svg",
+   "title": "Cloudinary",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#3448C5"
+  },
+  "brands:cockroachlabs": {
+   "file": "brands/cockroachlabs.svg",
+   "title": "Cockroach Labs",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#6933FF"
+  },
+  "brands:confluence": {
+   "file": "brands/confluence.svg",
+   "title": "Confluence",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#172B4D"
+  },
+  "brands:consul": {
+   "file": "brands/consul.svg",
+   "title": "Consul",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#F24C53"
+  },
+  "brands:databricks": {
+   "file": "brands/databricks.svg",
+   "title": "Databricks",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FF3621"
+  },
+  "brands:datadog": {
+   "file": "brands/datadog.svg",
+   "title": "Datadog",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#632CA6"
+  },
+  "brands:debian": {
+   "file": "brands/debian.svg",
+   "title": "Debian",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#A81D33"
+  },
+  "brands:digitalocean": {
+   "file": "brands/digitalocean.svg",
+   "title": "DigitalOcean",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#0080FF"
+  },
+  "brands:discord": {
+   "file": "brands/discord.svg",
+   "title": "Discord",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#5865F2"
+  },
+  "brands:django": {
+   "file": "brands/django.svg",
+   "title": "Django",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#092E20"
+  },
+  "brands:docker": {
+   "file": "brands/docker.svg",
+   "title": "Docker",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#6172FF"
+  },
+  "brands:drizzle": {
+   "file": "brands/drizzle.svg",
+   "title": "Drizzle",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#C5F74F"
+  },
+  "brands:elasticsearch": {
+   "file": "brands/elasticsearch.svg",
+   "title": "Elasticsearch",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#005571"
+  },
+  "brands:envoyproxy": {
+   "file": "brands/envoyproxy.svg",
+   "title": "Envoy Proxy",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#AC6199"
+  },
+  "brands:express": {
+   "file": "brands/express.svg",
+   "title": "Express",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#0A0A0A"
+  },
+  "brands:fastapi": {
+   "file": "brands/fastapi.svg",
+   "title": "FastAPI",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#009688"
+  },
+  "brands:figma": {
+   "file": "brands/figma.svg",
+   "title": "Figma",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#F24E1E"
+  },
+  "brands:firebase": {
+   "file": "brands/firebase.svg",
+   "title": "Firebase",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#DD2C00"
+  },
+  "brands:firefoxbrowser": {
+   "file": "brands/firefoxbrowser.svg",
+   "title": "Firefox Browser",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FF7139"
+  },
+  "brands:flask": {
+   "file": "brands/flask.svg",
+   "title": "Flask",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#3BABC3"
+  },
+  "brands:flutter": {
+   "file": "brands/flutter.svg",
+   "title": "Flutter",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#02569B"
+  },
+  "brands:flydotio": {
+   "file": "brands/flydotio.svg",
+   "title": "Fly.io",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#24175B"
+  },
+  "brands:github": {
+   "file": "brands/github.svg",
+   "title": "GitHub",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#181717"
+  },
+  "brands:githubactions": {
+   "file": "brands/githubactions.svg",
+   "title": "GitHub Actions",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#2088FF"
+  },
+  "brands:gitlab": {
+   "file": "brands/gitlab.svg",
+   "title": "GitLab",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FC6D26"
+  },
+  "brands:go": {
+   "file": "brands/go.svg",
+   "title": "Go",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#00ADD8"
+  },
+  "brands:googleanalytics": {
+   "file": "brands/googleanalytics.svg",
+   "title": "Google Analytics",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#E37400"
+  },
+  "brands:googlechrome": {
+   "file": "brands/googlechrome.svg",
+   "title": "Google Chrome",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#4285F4"
+  },
+  "brands:googlecloud": {
+   "file": "brands/googlecloud.svg",
+   "title": "Google Cloud",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#4285F4"
+  },
+  "brands:googlegemini": {
+   "file": "brands/googlegemini.svg",
+   "title": "Google Gemini",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#8E75B2"
+  },
+  "brands:grafana": {
+   "file": "brands/grafana.svg",
+   "title": "Grafana",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#F46800"
+  },
+  "brands:graphql": {
+   "file": "brands/graphql.svg",
+   "title": "GraphQL",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#E10098"
+  },
+  "brands:hasura": {
+   "file": "brands/hasura.svg",
+   "title": "Hasura",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#1EB4D4"
+  },
+  "brands:helm": {
+   "file": "brands/helm.svg",
+   "title": "Helm",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#0F1689"
+  },
+  "brands:huggingface": {
+   "file": "brands/huggingface.svg",
+   "title": "Hugging Face",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FFD21E"
+  },
+  "brands:istio": {
+   "file": "brands/istio.svg",
+   "title": "Istio",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#466BB0"
+  },
+  "brands:javascript": {
+   "file": "brands/javascript.svg",
+   "title": "JavaScript",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#F7DF1E"
+  },
+  "brands:jenkins": {
+   "file": "brands/jenkins.svg",
+   "title": "Jenkins",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#D24939"
+  },
+  "brands:jira": {
+   "file": "brands/jira.svg",
+   "title": "Jira",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#0052CC"
+  },
+  "brands:jupyter": {
+   "file": "brands/jupyter.svg",
+   "title": "Jupyter",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#F37626"
+  },
+  "brands:keycloak": {
+   "file": "brands/keycloak.svg",
+   "title": "Keycloak",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#4D4D4D"
+  },
+  "brands:kotlin": {
+   "file": "brands/kotlin.svg",
+   "title": "Kotlin",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#7F52FF"
+  },
+  "brands:kubernetes": {
+   "file": "brands/kubernetes.svg",
+   "title": "Kubernetes",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#326CE5"
+  },
+  "brands:langchain": {
+   "file": "brands/langchain.svg",
+   "title": "LangChain",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#7FC8FF"
+  },
+  "brands:linear": {
+   "file": "brands/linear.svg",
+   "title": "Linear",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#5E6AD2"
+  },
+  "brands:linux": {
+   "file": "brands/linux.svg",
+   "title": "Linux",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FCC624"
+  },
+  "brands:mailchimp": {
+   "file": "brands/mailchimp.svg",
+   "title": "MailChimp",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FFE01B"
+  },
+  "brands:mailgun": {
+   "file": "brands/mailgun.svg",
+   "title": "Mailgun",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#F06B66"
+  },
+  "brands:mariadb": {
+   "file": "brands/mariadb.svg",
+   "title": "MariaDB",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#003545"
+  },
+  "brands:meilisearch": {
+   "file": "brands/meilisearch.svg",
+   "title": "Meilisearch",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FF5CAA"
+  },
+  "brands:milvus": {
+   "file": "brands/milvus.svg",
+   "title": "Milvus",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#00A1EA"
+  },
+  "brands:minio": {
+   "file": "brands/minio.svg",
+   "title": "MinIO",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#C72E49"
+  },
+  "brands:mixpanel": {
+   "file": "brands/mixpanel.svg",
+   "title": "Mixpanel",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#7856FF"
+  },
+  "brands:mlflow": {
+   "file": "brands/mlflow.svg",
+   "title": "MLflow",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#0194E2"
+  },
+  "brands:mongodb": {
+   "file": "brands/mongodb.svg",
+   "title": "MongoDB",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#47A248"
+  },
+  "brands:mysql": {
+   "file": "brands/mysql.svg",
+   "title": "MySQL",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#4479A1"
+  },
+  "brands:neo4j": {
+   "file": "brands/neo4j.svg",
+   "title": "Neo4j",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#4581C3"
+  },
+  "brands:neon": {
+   "file": "brands/neon.svg",
+   "title": "Neon",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#34D59A"
+  },
+  "brands:nestjs": {
+   "file": "brands/nestjs.svg",
+   "title": "NestJS",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#E0234E"
+  },
+  "brands:netlify": {
+   "file": "brands/netlify.svg",
+   "title": "Netlify",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:nextdotjs": {
+   "file": "brands/nextdotjs.svg",
+   "title": "Next.js",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:nginx": {
+   "file": "brands/nginx.svg",
+   "title": "NGINX",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#009639"
+  },
+  "brands:nginxproxymanager": {
+   "file": "brands/nginxproxymanager.svg",
+   "title": "Nginx Proxy Manager",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#F15833"
+  },
+  "brands:nodedotjs": {
+   "file": "brands/nodedotjs.svg",
+   "title": "Node.js",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#5FA04E"
+  },
+  "brands:notion": {
+   "file": "brands/notion.svg",
+   "title": "Notion",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:okta": {
+   "file": "brands/okta.svg",
+   "title": "Okta",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#007DC1"
+  },
+  "brands:ollama": {
+   "file": "brands/ollama.svg",
+   "title": "Ollama",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:openapiinitiative": {
+   "file": "brands/openapiinitiative.svg",
+   "title": "OpenAPI Initiative",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#6BA539"
+  },
+  "brands:openjdk": {
+   "file": "brands/openjdk.svg",
+   "title": "OpenJDK",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:opensearch": {
+   "file": "brands/opensearch.svg",
+   "title": "OpenSearch",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#005EB8"
+  },
+  "brands:opentelemetry": {
+   "file": "brands/opentelemetry.svg",
+   "title": "OpenTelemetry",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:paypal": {
+   "file": "brands/paypal.svg",
+   "title": "PayPal",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#002991"
+  },
+  "brands:planetscale": {
+   "file": "brands/planetscale.svg",
+   "title": "PlanetScale",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:pocketbase": {
+   "file": "brands/pocketbase.svg",
+   "title": "PocketBase",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#B8DBE4"
+  },
+  "brands:postgresql": {
+   "file": "brands/postgresql.svg",
+   "title": "PostgreSQL",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#4169E1"
+  },
+  "brands:posthog": {
+   "file": "brands/posthog.svg",
+   "title": "PostHog",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:postman": {
+   "file": "brands/postman.svg",
+   "title": "Postman",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FF6C37"
+  },
+  "brands:prisma": {
+   "file": "brands/prisma.svg",
+   "title": "Prisma",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#2D3748"
+  },
+  "brands:prometheus": {
+   "file": "brands/prometheus.svg",
+   "title": "Prometheus",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#E6522C"
+  },
+  "brands:pulumi": {
+   "file": "brands/pulumi.svg",
+   "title": "Pulumi",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#8A3391"
+  },
+  "brands:python": {
+   "file": "brands/python.svg",
+   "title": "Python",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#3776AB"
+  },
+  "brands:pytorch": {
+   "file": "brands/pytorch.svg",
+   "title": "PyTorch",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#EE4C2C"
+  },
+  "brands:qdrant": {
+   "file": "brands/qdrant.svg",
+   "title": "Qdrant",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#DC244C"
+  },
+  "brands:rabbitmq": {
+   "file": "brands/rabbitmq.svg",
+   "title": "RabbitMQ",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FF6600"
+  },
+  "brands:railway": {
+   "file": "brands/railway.svg",
+   "title": "Railway",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#0B0D0E"
+  },
+  "brands:ray": {
+   "file": "brands/ray.svg",
+   "title": "Ray",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#028CF0"
+  },
+  "brands:react": {
+   "file": "brands/react.svg",
+   "title": "React",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#61DAFB"
+  },
+  "brands:redis": {
+   "file": "brands/redis.svg",
+   "title": "Redis",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FF4438"
+  },
+  "brands:render": {
+   "file": "brands/render.svg",
+   "title": "Render",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:resend": {
+   "file": "brands/resend.svg",
+   "title": "Resend",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:rust": {
+   "file": "brands/rust.svg",
+   "title": "Rust",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:safari": {
+   "file": "brands/safari.svg",
+   "title": "Safari",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#006CFF"
+  },
+  "brands:sentry": {
+   "file": "brands/sentry.svg",
+   "title": "Sentry",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#362D59"
+  },
+  "brands:sequelize": {
+   "file": "brands/sequelize.svg",
+   "title": "Sequelize",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#52B0E7"
+  },
+  "brands:shopify": {
+   "file": "brands/shopify.svg",
+   "title": "Shopify",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#7AB55C"
+  },
+  "brands:snowflake": {
+   "file": "brands/snowflake.svg",
+   "title": "Snowflake",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#29B5E8"
+  },
+  "brands:socketdotio": {
+   "file": "brands/socketdotio.svg",
+   "title": "Socket.io",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#010101"
+  },
+  "brands:spring": {
+   "file": "brands/spring.svg",
+   "title": "Spring",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#6DB33F"
+  },
+  "brands:springboot": {
+   "file": "brands/springboot.svg",
+   "title": "Spring Boot",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#6DB33F"
+  },
+  "brands:sqlite": {
+   "file": "brands/sqlite.svg",
+   "title": "SQLite",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#003B57"
+  },
+  "brands:stripe": {
+   "file": "brands/stripe.svg",
+   "title": "Stripe",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#635BFF"
+  },
+  "brands:supabase": {
+   "file": "brands/supabase.svg",
+   "title": "Supabase",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#3FCF8E"
+  },
+  "brands:svelte": {
+   "file": "brands/svelte.svg",
+   "title": "Svelte",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FF3E00"
+  },
+  "brands:swagger": {
+   "file": "brands/swagger.svg",
+   "title": "Swagger",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#85EA2D"
+  },
+  "brands:swift": {
+   "file": "brands/swift.svg",
+   "title": "Swift",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#F05138"
+  },
+  "brands:tailwindcss": {
+   "file": "brands/tailwindcss.svg",
+   "title": "Tailwind CSS",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#06B6D4"
+  },
+  "brands:telegram": {
+   "file": "brands/telegram.svg",
+   "title": "Telegram",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#26A5E4"
+  },
+  "brands:temporal": {
+   "file": "brands/temporal.svg",
+   "title": "Temporal",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:tensorflow": {
+   "file": "brands/tensorflow.svg",
+   "title": "TensorFlow",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FF6F00"
+  },
+  "brands:terraform": {
+   "file": "brands/terraform.svg",
+   "title": "Terraform",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#844FBA"
+  },
+  "brands:traefikproxy": {
+   "file": "brands/traefikproxy.svg",
+   "title": "Traefik Proxy",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#24A1C1"
+  },
+  "brands:trpc": {
+   "file": "brands/trpc.svg",
+   "title": "tRPC",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#2596BE"
+  },
+  "brands:turso": {
+   "file": "brands/turso.svg",
+   "title": "Turso",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#4FF8D2"
+  },
+  "brands:typescript": {
+   "file": "brands/typescript.svg",
+   "title": "TypeScript",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#3178C6"
+  },
+  "brands:ubuntu": {
+   "file": "brands/ubuntu.svg",
+   "title": "Ubuntu",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#E95420"
+  },
+  "brands:upstash": {
+   "file": "brands/upstash.svg",
+   "title": "Upstash",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#00E9A3"
+  },
+  "brands:vault": {
+   "file": "brands/vault.svg",
+   "title": "Vault",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#FFEC6E"
+  },
+  "brands:vercel": {
+   "file": "brands/vercel.svg",
+   "title": "Vercel",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#000000"
+  },
+  "brands:vite": {
+   "file": "brands/vite.svg",
+   "title": "Vite",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#9135FF"
+  },
+  "brands:vuedotjs": {
+   "file": "brands/vuedotjs.svg",
+   "title": "Vue.js",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#4FC08D"
+  },
+  "brands:whatsapp": {
+   "file": "brands/whatsapp.svg",
+   "title": "WhatsApp",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#25D366"
+  },
+  "brands:zoom": {
+   "file": "brands/zoom.svg",
+   "title": "Zoom",
+   "set": "brands",
+   "tint": "fill",
+   "color": "#0B5CFF"
+  }
+ },
+ "aliases": {
+  "pg": "brands:postgresql",
+  "postgres": "brands:postgresql",
+  "mongo": "brands:mongodb",
+  "kafka": "brands:apachekafka",
+  "k8s": "brands:kubernetes",
+  "node": "brands:nodedotjs",
+  "nodejs": "brands:nodedotjs",
+  "nextjs": "brands:nextdotjs",
+  "next": "brands:nextdotjs",
+  "vue": "brands:vuedotjs",
+  "java": "brands:openjdk",
+  "golang": "brands:go",
+  "gcp": "brands:googlecloud",
+  "google-cloud": "brands:googlecloud",
+  "spark": "brands:apachespark",
+  "airflow": "brands:apacheairflow",
+  "flink": "brands:apacheflink",
+  "cassandra": "brands:apachecassandra",
+  "elastic": "brands:elasticsearch",
+  "es": "brands:elasticsearch",
+  "github-actions": "brands:githubactions",
+  "traefik": "brands:traefikproxy",
+  "envoy": "brands:envoyproxy",
+  "gemini": "brands:googlegemini",
+  "hf": "brands:huggingface",
+  "cockroachdb": "brands:cockroachlabs",
+  "socketio": "brands:socketdotio",
+  "tailwind": "brands:tailwindcss",
+  "ts": "brands:typescript",
+  "js": "brands:javascript",
+  "spring-boot": "brands:springboot",
+  "hashicorp-vault": "brands:vault",
+  "otel": "brands:opentelemetry",
+  "client": "generic:laptop",
+  "browser": "generic:app-window",
+  "web": "generic:app-window",
+  "frontend": "generic:app-window",
+  "mobile": "generic:smartphone",
+  "phone": "generic:smartphone",
+  "desktop": "generic:monitor",
+  "db": "generic:database",
+  "sql": "generic:database",
+  "vector-db": "generic:database-zap",
+  "vectordb": "generic:database-zap",
+  "cache": "generic:zap",
+  "queue": "generic:list-ordered",
+  "message-queue": "generic:list-ordered",
+  "stream": "generic:activity",
+  "event-bus": "generic:radio",
+  "pubsub": "generic:radio",
+  "topic": "generic:radio",
+  "storage": "generic:hard-drive",
+  "disk": "generic:hard-drive",
+  "bucket": "generic:archive",
+  "object-storage": "generic:archive",
+  "load-balancer": "generic:split",
+  "lb": "generic:split",
+  "gateway": "generic:router",
+  "api-gateway": "generic:router",
+  "api": "generic:webhook",
+  "service": "generic:box",
+  "microservice": "generic:box",
+  "services": "generic:boxes",
+  "cdn": "generic:globe",
+  "dns": "generic:globe-lock",
+  "internet": "generic:earth",
+  "auth": "generic:key-round",
+  "identity": "generic:fingerprint",
+  "secret": "generic:key",
+  "secrets": "generic:key",
+  "firewall": "generic:shield",
+  "waf": "generic:shield-check",
+  "security": "generic:shield",
+  "worker": "generic:cog",
+  "job": "generic:cog",
+  "cron": "generic:clock",
+  "scheduler": "generic:calendar",
+  "function": "generic:zap",
+  "lambda": "generic:zap",
+  "serverless": "generic:zap",
+  "vm": "generic:server",
+  "host": "generic:server",
+  "cluster": "generic:boxes",
+  "llm": "generic:brain",
+  "model": "generic:brain",
+  "ml": "generic:brain",
+  "ai": "generic:sparkles",
+  "agent": "generic:bot",
+  "email": "generic:mail",
+  "notification": "generic:bell",
+  "notifications": "generic:bell",
+  "chat": "generic:message-square",
+  "analytics": "generic:chart-line",
+  "metrics": "generic:chart-line",
+  "monitoring": "generic:activity",
+  "logs": "generic:file-text",
+  "logging": "generic:file-text",
+  "dashboard": "generic:layout-dashboard",
+  "payment": "generic:credit-card",
+  "payments": "generic:credit-card",
+  "admin": "generic:user-cog",
+  "team": "generic:users",
+  "customer": "generic:user",
+  "iot": "generic:cpu",
+  "device": "generic:cpu",
+  "data-warehouse": "generic:warehouse",
+  "data-lake": "generic:database",
+  "etl": "generic:workflow",
+  "pipeline": "generic:workflow",
+  "search": "generic:search",
+  "cli": "generic:terminal",
+  "repo": "generic:git-branch",
+  "ci": "generic:rocket",
+  "deploy": "generic:rocket"
+ }
+}

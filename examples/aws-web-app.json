@@ -1,0 +1,109 @@
+{
+  "title": "Three-tier web app on AWS",
+  "subtitle": "Load-balanced EC2 fleet with a managed database",
+  "theme": "cloud",
+  "direction": "right",
+  "groups": [
+    {
+      "id": "aws",
+      "label": "AWS Cloud",
+      "type": "aws-cloud"
+    },
+    {
+      "id": "region",
+      "label": "us-east-1",
+      "type": "aws-region",
+      "parent": "aws"
+    },
+    {
+      "id": "vpc",
+      "label": "VPC",
+      "type": "aws-vpc",
+      "parent": "region"
+    },
+    {
+      "id": "public",
+      "label": "Public subnet",
+      "type": "aws-subnet-public",
+      "parent": "vpc"
+    },
+    {
+      "id": "private",
+      "label": "Private subnet",
+      "type": "aws-subnet-private",
+      "parent": "vpc"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "users",
+      "label": "Users",
+      "icon": "users",
+      "kind": "user"
+    },
+    {
+      "id": "cdn",
+      "label": "CloudFront",
+      "icon": "cdn",
+      "kind": "frontend",
+      "group": "aws"
+    },
+    {
+      "id": "lb",
+      "label": "Load Balancer",
+      "icon": "load-balancer",
+      "kind": "infra",
+      "group": "public"
+    },
+    {
+      "id": "app1",
+      "label": "EC2 Instance 1",
+      "icon": "server",
+      "kind": "backend",
+      "group": "private"
+    },
+    {
+      "id": "app2",
+      "label": "EC2 Instance 2",
+      "icon": "server",
+      "kind": "backend",
+      "group": "private"
+    },
+    {
+      "id": "db",
+      "label": "RDS PostgreSQL",
+      "icon": "postgres",
+      "kind": "data",
+      "group": "private"
+    }
+  ],
+  "edges": [
+    {
+      "from": "users",
+      "to": "cdn",
+      "label": "HTTPS"
+    },
+    {
+      "from": "cdn",
+      "to": "lb"
+    },
+    {
+      "from": "lb",
+      "to": "app1"
+    },
+    {
+      "from": "lb",
+      "to": "app2"
+    },
+    {
+      "from": "app1",
+      "to": "db",
+      "label": "SQL"
+    },
+    {
+      "from": "app2",
+      "to": "db",
+      "label": "SQL"
+    }
+  ]
+}

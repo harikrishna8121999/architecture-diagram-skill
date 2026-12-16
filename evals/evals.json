@@ -1,0 +1,69 @@
+[
+  {
+    "skills": [
+      "architecture-diagrams"
+    ],
+    "query": "Draw the architecture of this project for the README.",
+    "files": [
+      "evals/fixtures/compose-app/docker-compose.yml"
+    ],
+    "expected_behavior": [
+      "Reads docker-compose.yml and names nodes after the real services (web, api, worker, postgres, redis)",
+      "Writes a spec JSON and renders it with scripts/render.mjs; does not hand-write SVG or HTML",
+      "Uses the clean theme (README use) and real icons: postgresql, redis, nginx",
+      "Opens the PNG and fixes every renderer warning before delivering",
+      "Delivers SVG and PNG paths and keeps the spec JSON next to them"
+    ]
+  },
+  {
+    "skills": [
+      "architecture-diagrams"
+    ],
+    "query": "Make an AWS reference architecture for a serverless image-resize pipeline: S3 upload triggers Lambda, results go to another bucket and DynamoDB. Use the official AWS icons.",
+    "files": [],
+    "expected_behavior": [
+      "Checks installed icon sets with scripts/icons.mjs sets and runs fetch-cloud-icons.mjs aws if the pack is missing",
+      "Uses the cloud theme with aws:s3, aws:lambda and aws:dynamodb icons",
+      "Wraps services in aws-cloud and aws-region groups",
+      "Flow runs left to right: upload -> source bucket -> Lambda -> output bucket and DynamoDB"
+    ]
+  },
+  {
+    "skills": [
+      "architecture-diagrams"
+    ],
+    "query": "I want a hand-drawn, Excalidraw-style diagram of a RAG chatbot for my blog post, and I want to tweak it in Excalidraw afterwards.",
+    "files": [],
+    "expected_behavior": [
+      "Uses the sketch theme",
+      "Shows ingestion and query paths as two groups, with the vector store between them",
+      "Numbers the query path with step badges",
+      "Renders with --format including excalidraw and gives the .excalidraw path with a note to open it at excalidraw.com"
+    ]
+  },
+  {
+    "skills": [
+      "architecture-diagrams"
+    ],
+    "query": "Change the diagram in docs/diagrams/orders.json to the whiteboard style and add a Redis cache in front of the database.",
+    "files": [
+      "examples/k8s-microservices.json"
+    ],
+    "expected_behavior": [
+      "Edits the existing spec instead of starting over",
+      "Adds one node with the redis icon and the edges that pass through it",
+      "Renders with --theme whiteboard and reviews the PNG"
+    ]
+  },
+  {
+    "skills": [
+      "architecture-diagrams"
+    ],
+    "query": "Draw a UML sequence diagram of the login flow.",
+    "files": [],
+    "expected_behavior": [
+      "Explains that this skill draws architecture diagrams, not sequence diagrams",
+      "Offers an architecture view with numbered steps, or a Mermaid sequenceDiagram written directly, instead of forcing the renderer"
+    ]
+  }
+]

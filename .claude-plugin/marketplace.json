@@ -1,0 +1,14 @@
+{
+  "name": "arch-diagrams",
+  "owner": {
+    "name": "Harikrishna V Shetty"
+  },
+  "description": "Architecture diagram skill for coding agents",
+  "plugins": [
+    {
+      "name": "architecture-diagrams",
+      "source": "./",
+      "description": "Professional architecture diagrams: ELK layout, 6 themes, official cloud icons, editable exports."
+    }
+  ]
+}

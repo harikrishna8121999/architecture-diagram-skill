@@ -1,0 +1,105 @@
+{
+  "title": "Serverless orders API",
+  "subtitle": "AWS reference style with official service icons",
+  "theme": "cloud",
+  "direction": "right",
+  "groups": [
+    {
+      "id": "aws",
+      "label": "AWS Cloud",
+      "type": "aws-cloud"
+    },
+    {
+      "id": "region",
+      "label": "eu-west-1",
+      "type": "aws-region",
+      "parent": "aws"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "client",
+      "label": "Mobile app",
+      "icon": "mobile",
+      "kind": "user"
+    },
+    {
+      "id": "cognito",
+      "label": "Cognito",
+      "icon": "aws:cognito",
+      "group": "region"
+    },
+    {
+      "id": "apigw",
+      "label": "API Gateway",
+      "icon": "aws:api-gateway",
+      "group": "region"
+    },
+    {
+      "id": "fn",
+      "label": "Orders Lambda",
+      "icon": "aws:lambda",
+      "group": "region"
+    },
+    {
+      "id": "table",
+      "label": "DynamoDB",
+      "icon": "aws:dynamodb",
+      "group": "region"
+    },
+    {
+      "id": "queue",
+      "label": "SQS queue",
+      "icon": "aws:sqs",
+      "group": "region"
+    },
+    {
+      "id": "bucket",
+      "label": "S3 receipts",
+      "icon": "aws:s3",
+      "group": "region"
+    },
+    {
+      "id": "worker",
+      "label": "Fulfilment Lambda",
+      "icon": "aws:lambda",
+      "group": "region"
+    }
+  ],
+  "edges": [
+    {
+      "from": "client",
+      "to": "apigw",
+      "label": "HTTPS"
+    },
+    {
+      "from": "client",
+      "to": "cognito",
+      "label": "sign in",
+      "style": "dashed"
+    },
+    {
+      "from": "apigw",
+      "to": "fn"
+    },
+    {
+      "from": "fn",
+      "to": "table",
+      "label": "write"
+    },
+    {
+      "from": "fn",
+      "to": "queue",
+      "label": "enqueue"
+    },
+    {
+      "from": "fn",
+      "to": "bucket",
+      "label": "receipts"
+    },
+    {
+      "from": "queue",
+      "to": "worker"
+    }
+  ]
+}

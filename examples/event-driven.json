@@ -1,0 +1,71 @@
+{
+  "title": "Event-driven order flow",
+  "theme": "whiteboard",
+  "direction": "right",
+  "nodes": [
+    {
+      "id": "checkout",
+      "label": "Checkout",
+      "icon": "shopping-cart",
+      "kind": "frontend"
+    },
+    {
+      "id": "orders",
+      "label": "Order service",
+      "icon": "service",
+      "kind": "backend"
+    },
+    {
+      "id": "bus",
+      "label": "Event bus",
+      "icon": "kafka",
+      "kind": "messaging"
+    },
+    {
+      "id": "pay",
+      "label": "Payments",
+      "icon": "payment",
+      "kind": "backend"
+    },
+    {
+      "id": "stock",
+      "label": "Inventory",
+      "icon": "warehouse",
+      "kind": "backend"
+    },
+    {
+      "id": "mail",
+      "label": "Emails",
+      "icon": "email",
+      "kind": "external"
+    }
+  ],
+  "edges": [
+    {
+      "from": "checkout",
+      "to": "orders",
+      "label": "place order"
+    },
+    {
+      "from": "orders",
+      "to": "bus",
+      "label": "OrderPlaced",
+      "style": "dashed"
+    },
+    {
+      "from": "bus",
+      "to": "pay",
+      "style": "dashed"
+    },
+    {
+      "from": "bus",
+      "to": "stock",
+      "style": "dashed"
+    },
+    {
+      "from": "bus",
+      "to": "mail",
+      "style": "dashed"
+    }
+  ]
+}

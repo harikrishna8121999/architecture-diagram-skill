@@ -1,0 +1,111 @@
+{
+  "title": "RAG chatbot",
+  "subtitle": "Answers questions from company docs",
+  "theme": "clean",
+  "direction": "right",
+  "legend": true,
+  "groups": [
+    {
+      "id": "ingest",
+      "label": "Ingestion",
+      "color": "orange"
+    },
+    {
+      "id": "serve",
+      "label": "Query path",
+      "color": "blue"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "user",
+      "label": "User",
+      "sublabel": "Web chat",
+      "icon": "user",
+      "kind": "user"
+    },
+    {
+      "id": "ui",
+      "label": "Chat UI",
+      "sublabel": "Next.js",
+      "icon": "nextjs",
+      "kind": "frontend",
+      "group": "serve"
+    },
+    {
+      "id": "api",
+      "label": "Chat API",
+      "sublabel": "FastAPI",
+      "icon": "fastapi",
+      "kind": "backend",
+      "group": "serve"
+    },
+    {
+      "id": "llm",
+      "label": "LLM",
+      "sublabel": "Claude",
+      "icon": "anthropic",
+      "kind": "ai",
+      "group": "serve"
+    },
+    {
+      "id": "vdb",
+      "label": "Vector store",
+      "sublabel": "pgvector",
+      "icon": "postgres",
+      "kind": "data"
+    },
+    {
+      "id": "docs",
+      "label": "Docs bucket",
+      "sublabel": "PDF, HTML",
+      "icon": "bucket",
+      "kind": "data",
+      "group": "ingest"
+    },
+    {
+      "id": "embed",
+      "label": "Embedder job",
+      "sublabel": "nightly",
+      "icon": "worker",
+      "kind": "ai",
+      "group": "ingest"
+    }
+  ],
+  "edges": [
+    {
+      "from": "user",
+      "to": "ui",
+      "step": 1
+    },
+    {
+      "from": "ui",
+      "to": "api",
+      "label": "question",
+      "step": 2
+    },
+    {
+      "from": "api",
+      "to": "vdb",
+      "label": "top-k search",
+      "step": 3
+    },
+    {
+      "from": "api",
+      "to": "llm",
+      "label": "prompt + context",
+      "step": 4
+    },
+    {
+      "from": "docs",
+      "to": "embed",
+      "label": "chunks"
+    },
+    {
+      "from": "embed",
+      "to": "vdb",
+      "label": "vectors",
+      "style": "dashed"
+    }
+  ]
+}

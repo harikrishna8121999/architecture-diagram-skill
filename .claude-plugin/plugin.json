@@ -1,0 +1,23 @@
+{
+  "name": "architecture-diagrams",
+  "version": "0.1.0",
+  "description": "Professional architecture diagrams from a JSON spec: ELK layout, 6 themes (clean, sketch, cloud, whiteboard, blueprint, mono), official cloud icons, SVG/PNG plus editable Excalidraw, draw.io and Mermaid.",
+  "author": {
+    "name": "Harikrishna V Shetty",
+    "url": "https://github.com/harikrishna8121999"
+  },
+  "homepage": "https://github.com/harikrishna8121999/arch-diagrams",
+  "repository": "https://github.com/harikrishna8121999/arch-diagrams",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "diagram",
+    "system-design",
+    "excalidraw",
+    "drawio",
+    "mermaid",
+    "aws",
+    "skill"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

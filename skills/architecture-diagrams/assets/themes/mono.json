@@ -1,0 +1,59 @@
+{
+  "name": "mono",
+  "label": "Mono",
+  "description": "Print look: black and white only, no shadows; good for papers, interviews and slides.",
+  "background": "#ffffff",
+  "grid": null,
+  "font": {
+    "file": "Inter-400.ttf",
+    "family": "Inter",
+    "fallback": "Helvetica, Arial, sans-serif",
+    "webfont": "Inter:wght@400;500;600;700",
+    "size": 13,
+    "color": "#111111",
+    "muted": "#555555",
+    "titleSize": 22,
+    "weight": 600
+  },
+  "rough": null,
+  "node": {
+    "style": "card",
+    "minWidth": 150,
+    "maxWidth": 240,
+    "padding": 14,
+    "radius": 6,
+    "fill": "#ffffff",
+    "stroke": "#111111",
+    "strokeWidth": 1.2,
+    "shadow": false,
+    "iconSize": 22,
+    "iconBox": "plain",
+    "iconTint": "#111111",
+    "iconMono": true
+  },
+  "edge": {
+    "color": "#111111",
+    "width": 1.2,
+    "routing": "ORTHOGONAL",
+    "cornerRadius": 0,
+    "arrow": "triangle",
+    "labelBg": "#ffffff",
+    "labelBorder": null,
+    "labelColor": "#333333",
+    "labelSize": 11
+  },
+  "group": {
+    "fill": "#f4f4f4",
+    "stroke": "#888888",
+    "strokeWidth": 1,
+    "dash": "4 3",
+    "radius": 6,
+    "labelColor": "#333333",
+    "labelSize": 12,
+    "tintFill": false
+  },
+  "vendorGroups": false,
+  "palette": {
+    "default": "#111111"
+  }
+}

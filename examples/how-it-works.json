@@ -1,0 +1,68 @@
+{
+  "title": "How the skill works",
+  "theme": "sketch",
+  "direction": "right",
+  "spacing": "compact",
+  "nodes": [
+    {
+      "id": "llm",
+      "label": "Agent",
+      "sublabel": "writes spec.json",
+      "icon": "llm",
+      "kind": "ai"
+    },
+    {
+      "id": "elk",
+      "label": "ELK layout",
+      "sublabel": "places boxes",
+      "icon": "workflow",
+      "kind": "backend"
+    },
+    {
+      "id": "theme",
+      "label": "Theme",
+      "sublabel": "6 styles",
+      "icon": "palette",
+      "kind": "frontend"
+    },
+    {
+      "id": "lint",
+      "label": "Review",
+      "sublabel": "lint + PNG",
+      "icon": "scan",
+      "kind": "security"
+    },
+    {
+      "id": "files",
+      "label": "Files",
+      "sublabel": "SVG PNG + editable",
+      "icon": "file",
+      "kind": "data"
+    }
+  ],
+  "edges": [
+    {
+      "from": "llm",
+      "to": "elk"
+    },
+    {
+      "from": "elk",
+      "to": "theme"
+    },
+    {
+      "from": "theme",
+      "to": "lint"
+    },
+    {
+      "from": "lint",
+      "to": "llm",
+      "label": "fix warnings",
+      "style": "dashed"
+    },
+    {
+      "from": "lint",
+      "to": "files",
+      "label": "clean"
+    }
+  ]
+}

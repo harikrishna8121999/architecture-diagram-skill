@@ -1,0 +1,8 @@
+node_modules/
+# Official cloud icon packs: downloaded per user, never committed (vendor terms)
+skills/architecture-diagrams/assets/icons/cloud/
+# Icons each user downloads from Iconify
+skills/architecture-diagrams/assets/icons/custom/
+examples/out/
+*.log
+.DS_Store

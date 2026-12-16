@@ -1,0 +1,67 @@
+{
+  "name": "cloud",
+  "label": "Cloud",
+  "description": "Reference-architecture look: large service icons with labels below, vendor group frames (AWS/GCP/Azure style).",
+  "background": "#ffffff",
+  "grid": null,
+  "font": {
+    "file": "Inter-400.ttf",
+    "family": "Inter",
+    "fallback": "'Amazon Ember', 'Segoe UI', Arial, sans-serif",
+    "webfont": "Inter:wght@400;500;600;700",
+    "size": 13,
+    "color": "#232f3e",
+    "muted": "#687078",
+    "titleSize": 22,
+    "weight": 400
+  },
+  "rough": null,
+  "node": {
+    "style": "icon",
+    "minWidth": 110,
+    "maxWidth": 160,
+    "padding": 6,
+    "radius": 8,
+    "fill": "none",
+    "stroke": "none",
+    "strokeWidth": 0,
+    "shadow": false,
+    "iconSize": 52,
+    "iconBox": "tile",
+    "iconTint": "white"
+  },
+  "edge": {
+    "color": "#8d99a8",
+    "width": 1.4,
+    "routing": "ORTHOGONAL",
+    "cornerRadius": 0,
+    "arrow": "triangle",
+    "labelBg": "#ffffff",
+    "labelBorder": null,
+    "labelColor": "#545b64",
+    "labelSize": 11
+  },
+  "group": {
+    "fill": "none",
+    "stroke": "#7d8998",
+    "strokeWidth": 1.2,
+    "dash": "",
+    "radius": 0,
+    "labelColor": "#232f3e",
+    "labelSize": 12,
+    "tintFill": false
+  },
+  "vendorGroups": true,
+  "palette": {
+    "frontend": "#e7157b",
+    "backend": "#ed7100",
+    "data": "#c925d1",
+    "messaging": "#e7157b",
+    "infra": "#7aa116",
+    "security": "#dd344c",
+    "ai": "#01a88d",
+    "external": "#7d8998",
+    "user": "#232f3e",
+    "default": "#8c4fff"
+  }
+}

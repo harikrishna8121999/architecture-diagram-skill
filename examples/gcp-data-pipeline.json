@@ -1,0 +1,78 @@
+{
+  "title": "Analytics pipeline on Google Cloud",
+  "theme": "cloud",
+  "direction": "right",
+  "groups": [
+    {
+      "id": "proj",
+      "label": "analytics-prod",
+      "type": "gcp-project"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "app",
+      "label": "Mobile apps",
+      "icon": "mobile",
+      "kind": "user"
+    },
+    {
+      "id": "ps",
+      "label": "Pub/Sub",
+      "icon": "gcp:pubsub",
+      "group": "proj"
+    },
+    {
+      "id": "df",
+      "label": "Dataflow",
+      "icon": "gcp:dataflow",
+      "group": "proj"
+    },
+    {
+      "id": "gcs",
+      "label": "Raw events",
+      "icon": "gcp:gcs",
+      "group": "proj"
+    },
+    {
+      "id": "bq",
+      "label": "BigQuery",
+      "icon": "gcp:bigquery",
+      "group": "proj"
+    },
+    {
+      "id": "looker",
+      "label": "Dashboards",
+      "icon": "dashboard",
+      "kind": "frontend"
+    }
+  ],
+  "edges": [
+    {
+      "from": "app",
+      "to": "ps",
+      "label": "events"
+    },
+    {
+      "from": "ps",
+      "to": "df",
+      "label": "stream",
+      "style": "dashed"
+    },
+    {
+      "from": "df",
+      "to": "gcs",
+      "label": "archive"
+    },
+    {
+      "from": "df",
+      "to": "bq",
+      "label": "rows"
+    },
+    {
+      "from": "bq",
+      "to": "looker",
+      "label": "SQL"
+    }
+  ]
+}

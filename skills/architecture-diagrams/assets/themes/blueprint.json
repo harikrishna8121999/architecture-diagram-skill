@@ -1,0 +1,63 @@
+{
+  "name": "blueprint",
+  "label": "Blueprint",
+  "description": "Engineering-drawing look: deep blue grid, white line art, monospace labels.",
+  "background": "#0d3b66",
+  "grid": {
+    "type": "lines",
+    "size": 24,
+    "color": "#1d5288"
+  },
+  "font": {
+    "file": "JetBrainsMono-400.ttf",
+    "family": "JetBrains Mono",
+    "fallback": "Consolas, 'Courier New', monospace",
+    "webfont": "JetBrains+Mono:wght@400;600",
+    "size": 12,
+    "color": "#f1f7ff",
+    "muted": "#a9c6e8",
+    "titleSize": 20,
+    "weight": 700
+  },
+  "rough": null,
+  "node": {
+    "style": "card",
+    "minWidth": 160,
+    "maxWidth": 250,
+    "padding": 14,
+    "radius": 2,
+    "fill": "#0d3b66",
+    "stroke": "#e6f0ff",
+    "strokeWidth": 1.3,
+    "shadow": false,
+    "iconSize": 22,
+    "iconBox": "plain",
+    "iconTint": "#e6f0ff",
+    "iconMono": true
+  },
+  "edge": {
+    "color": "#cfe2ff",
+    "width": 1.2,
+    "routing": "ORTHOGONAL",
+    "cornerRadius": 0,
+    "arrow": "triangle",
+    "labelBg": "#0d3b66",
+    "labelBorder": null,
+    "labelColor": "#cfe2ff",
+    "labelSize": 11
+  },
+  "group": {
+    "fill": "none",
+    "stroke": "#8fb8ea",
+    "strokeWidth": 1,
+    "dash": "6 4",
+    "radius": 0,
+    "labelColor": "#cfe2ff",
+    "labelSize": 11,
+    "tintFill": false
+  },
+  "vendorGroups": false,
+  "palette": {
+    "default": "#e6f0ff"
+  }
+}
